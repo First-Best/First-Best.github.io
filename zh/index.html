@@ -1,0 +1,885 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>제주 진료 중국어</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="중국어">
+<meta name="theme-color" content="#0f7a6c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:0;color-scheme:light}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+</head><body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&family=Noto+Sans+SC:wght@400;600&display=swap">
+<style>
+/* Layout: phone-first single column, one view at a time, bottom tab bar */
+:root{
+  --bg:#f4f7f6; --card:#ffffff; --fg:#16201c; --muted:#5b6a65; --line:#d9e2df;
+  --accent:#0f7a6c; --accent-fg:#ffffff; --accent-soft:#e0f0ec;
+  --ok:#1d7a3a; --ok-soft:#e3f4e8; --bad:#b42318; --bad-soft:#fbe7e5; --warn:#8f5b00; --warn-soft:#fbf1dc;
+  --t1:#d1342f; --t2:#1f8a3b; --t3:#2a5bd7; --t4:#8e3fbf; --t0:#7b8a85;
+  --font:"Noto Sans KR",system-ui,-apple-system,sans-serif;
+  --zh:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#101614; --card:#19221f; --fg:#e5eeeb; --muted:#9cafa9; --line:#2b3834;
+  --accent:#4cc3ad; --accent-fg:#06201b; --accent-soft:#173832;
+  --ok:#6fd38a; --ok-soft:#163522; --bad:#ff8a80; --bad-soft:#3c1c1a; --warn:#f2c066; --warn-soft:#382b13;
+  --t1:#ff7b76; --t2:#6fd38a; --t3:#82a6ff; --t4:#d29bff; --t0:#8d9d98; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#101614; --card:#19221f; --fg:#e5eeeb; --muted:#9cafa9; --line:#2b3834;
+  --accent:#4cc3ad; --accent-fg:#06201b; --accent-soft:#173832;
+  --ok:#6fd38a; --ok-soft:#163522; --bad:#ff8a80; --bad-soft:#3c1c1a; --warn:#f2c066; --warn-soft:#382b13;
+  --t1:#ff7b76; --t2:#6fd38a; --t3:#82a6ff; --t4:#d29bff; --t0:#8d9d98; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.55}
+[hidden]{display:none!important}
+.wrap{max-width:640px;margin:0 auto;padding-block:16px calc(96px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:14px}
+h1{font-size:1.35rem;margin:0}
+h2{font-size:1.08rem;margin:0}
+h3{font-size:.98rem;margin:0}
+p{margin:0}
+.sub{color:var(--muted);font-size:.9rem}
+.small{font-size:.82rem;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.grow{flex:1 1 auto}
+button,.btn{font:inherit;font-size:.95rem;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:9px 14px;cursor:pointer;min-height:44px;-webkit-tap-highlight-color:transparent}
+button.primary,.btn.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent);font-weight:600}
+button.ghost{background:transparent}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.btn:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+textarea,select,input[type=text]{font:inherit;font-size:1.05rem;width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--fg)}
+textarea{min-height:60px;font-family:var(--zh);resize:vertical}
+select{font-size:.95rem}
+.zh{font-family:var(--zh)}
+.big-zh{font-family:var(--zh);font-size:1.7rem;font-weight:600;line-height:1.35;word-break:break-all}
+.py{font-size:1.08rem;display:flex;flex-wrap:wrap;column-gap:.45em}
+.py .w{white-space:nowrap}
+.t1{color:var(--t1)}.t2{color:var(--t2)}.t3{color:var(--t3)}.t4{color:var(--t4)}.t0{color:var(--t0)}
+.kp{font-size:.88rem;color:var(--muted)}
+.ko{font-size:1rem}
+.tip{font-size:.86rem;color:var(--warn);background:var(--warn-soft);border-radius:8px;padding:7px 10px}
+.badge{display:inline-block;font-size:.75rem;border-radius:999px;padding:2px 9px;border:1px solid var(--line);color:var(--muted)}
+.badge.warn{color:var(--warn);border-color:var(--warn);background:var(--warn-soft)}
+.badge.ok{color:var(--ok);border-color:var(--ok);background:var(--ok-soft)}
+.badge.bad{color:var(--bad);border-color:var(--bad);background:var(--bad-soft)}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.tile b{font-size:1.35rem;font-variant-numeric:tabular-nums}
+.tile span{font-size:.8rem;color:var(--muted)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.status{font-size:.92rem;border-radius:10px;padding:9px 11px;background:var(--bg);border:1px dashed var(--line);white-space:pre-wrap;word-break:break-word}
+.status.ok{color:var(--ok);border:1px solid var(--ok);background:var(--ok-soft)}
+.status.bad{color:var(--bad);border:1px solid var(--bad);background:var(--bad-soft)}
+.status.warn{color:var(--warn);border:1px solid var(--warn);background:var(--warn-soft)}
+.opts{display:grid;grid-template-columns:1fr;gap:8px}
+.opts button{text-align:left}
+.opts button.right{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.opts button.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.tone-opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tone-opts button{text-align:center;font-size:1.05rem}
+.diff{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:1rem}
+.diff span{padding:1px 6px;border-radius:6px}
+.diff .m{background:var(--ok-soft);color:var(--ok)}
+.diff .x{background:var(--bad-soft);color:var(--bad)}
+.diff .tn{background:var(--warn-soft);color:var(--warn)}
+.tilebox{display:flex;flex-wrap:wrap;gap:8px;min-height:52px;align-items:center}
+.tilebox.ans{border-bottom:2px solid var(--line);padding-bottom:8px}
+.tile-b{font-size:1.3rem;padding:6px 14px;min-height:46px}
+.tile-b:disabled{opacity:.25}
+.chat{display:flex;flex-direction:column;gap:8px}
+.bubble{max-width:88%;border-radius:12px;padding:8px 12px;font-size:.95rem;display:flex;flex-direction:column;gap:2px}
+.bubble.p{background:var(--accent-soft);align-self:flex-start}
+.bubble.d{background:var(--bg);border:1px solid var(--line);align-self:flex-end}
+.bubble .zh{font-size:1.15rem}
+.bubble .meta{font-size:.82rem;color:var(--muted)}
+.hide-text .hideable{filter:blur(7px)}
+.list{display:flex;flex-direction:column;gap:6px}
+.list button{text-align:left;display:flex;flex-direction:column;gap:0}
+.list button .zh{font-size:1.05rem}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{min-height:38px;padding:6px 12px;font-size:.9rem}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+nav.tabs button{border:0;border-radius:0;background:transparent;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:.75rem;padding:7px 2px;min-height:56px;color:var(--muted)}
+nav.tabs button .ic{font-size:1.25rem;line-height:1}
+nav.tabs button[aria-current="page"]{color:var(--accent);font-weight:700}
+.file-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center}
+.file-btn input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:0}
+audio,video{width:100%;max-width:100%}
+details summary{cursor:pointer;color:var(--accent);font-size:.92rem}
+.rule{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:.9rem}
+.rule b{white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+
+<div class="wrap">
+  <header class="row" style="justify-content:space-between">
+    <h1>제주 진료 중국어</h1>
+    <span class="small" id="syncMsg">저장 준비 중…</span>
+  </header>
+
+  <!-- HOME -->
+  <main id="v-home" class="view" style="display:flex;flex-direction:column;gap:14px">
+    <section class="card">
+      <div class="row" style="justify-content:space-between"><h2>오늘의 루틴</h2><span class="badge ok" id="streakB">🔥 0일 연속</span></div>
+      <div>
+        <div class="row" style="justify-content:space-between"><span class="small">오늘 목표</span><b class="small" id="xpLine">0 / 100 XP</b></div>
+        <div class="bar"><i id="xpBar" style="width:0"></i></div>
+      </div>
+      <p class="sub" id="routineInfo"></p>
+      <button class="primary" id="routineBtn">오늘의 루틴 시작</button>
+    </section>
+    <section class="card">
+      <h2>짜투리 1분</h2>
+      <p class="sub">지금 상황을 고르면 1분짜리 5문제가 나와요. 몇 번을 해도 돼요.</p>
+      <div class="opts">
+        <button data-quick="speak">🗣️ 말할 수 있어요 <span class="small">말하기·듣기</span></button>
+        <button data-quick="listen">🎧 이어폰만 있어요 <span class="small">듣기·성조</span></button>
+        <button data-quick="quiet">🤫 소리 못 내요 <span class="small">읽기·쓰기·글자 맞추기</span></button>
+        <button data-quick="hands">🚶 손이 바빠요 <span class="small">자동으로 들려주고 따라 말하기</span></button>
+      </div>
+    </section>
+    <section class="card">
+      <div class="row" style="justify-content:space-between"><h2>1단계 진척</h2><span class="small" id="homeDate"></span></div>
+      <div>
+        <div class="row" style="justify-content:space-between"><span>외운 문장 <span class="small">(3번 연속 정답)</span></span><b id="learnedN">0 / 60</b></div>
+        <div class="bar"><i id="learnedBar" style="width:0"></i></div>
+      </div>
+      <div class="tiles">
+        <div class="tile"><span>배운 문장</span><b id="stStarted">0</b></div>
+        <div class="tile"><span>성조 듣기 정답률</span><b id="stTone">–</b></div>
+        <div class="tile"><span>듣기 정답률</span><b id="stListen">–</b></div>
+        <div class="tile"><span>말하기 정답률</span><b id="stSpeak">–</b></div>
+        <div class="tile"><span>병음 쓰기 정답률</span><b id="stWrite">–</b></div>
+        <div class="tile"><span>롤플레이 통과</span><b id="stRp">–</b></div>
+      </div>
+    </section>
+    <section class="card">
+      <h2>다시 볼 문장</h2>
+      <div class="list" id="wrongList"></div>
+    </section>
+    <section class="card">
+      <h2>설정</h2>
+      <div class="row"><span class="small">하루 새 문장</span><div class="seg" id="newSeg"><button data-n="2">2개</button><button data-n="3">3개</button><button data-n="5">5개</button></div></div>
+      <div class="row"><span class="small">하루 목표</span><div class="seg" id="goalSeg"><button data-g="50">50 XP</button><button data-g="100">100 XP</button><button data-g="150">150 XP</button></div></div>
+      <div class="row"><span class="small">느리게 속도</span><div class="seg" id="slowSeg"><button data-r="0.5">0.5</button><button data-r="0.6">0.6</button><button data-r="0.7">0.7</button></div></div>
+      <label class="small" for="voiceSel">중국어 음성</label>
+      <select id="voiceSel"><option>불러오는 중…</option></select>
+      <p class="small">아이폰은 무음 모드를 끄면 소리가 나요. 기록은 아이폰·PC가 같이 써요.</p>
+      <div class="row"><button id="copyWeekly">주간 점검용 기록 복사</button></div>
+      <textarea id="weeklyBox" readonly hidden style="font-family:var(--font);font-size:.85rem;min-height:140px"></textarea>
+    </section>
+    <section class="card">
+      <details>
+        <summary>이 앱으로 공부하는 방법</summary>
+        <div class="small" style="display:flex;flex-direction:column;gap:6px;margin-top:8px">
+          <p><b>하루 한 번, 오늘의 루틴 (10~15분).</b> 새 문장을 배우고, 복습할 때가 된 문장을 말하기·듣기·쓰기로 번갈아 풀어요. 하루 목표 XP를 채우면 연속 학습일이 늘어요.</p>
+          <p><b>복습 간격.</b> 맞히면 1일 → 2일 → 4일 → 7일 → 14일 → 30일 뒤에 다시 나오고, 틀리면 간격이 줄어 곧 다시 나와요. 틀린 문제는 그날 루틴 끝에 한 번 더 나와요.</p>
+          <p><b>짜투리 시간마다 1분.</b> 엘리베이터, 시술 사이, 대기 시간에 상황 버튼 하나만 누르면 돼요. 소리를 못 내는 곳에서는 읽기·쓰기만, 걸을 때는 자동 재생으로 들으며 따라 말해요.</p>
+          <p><b>문제 종류.</b> 듣고 뜻 고르기, 글자 조각 맞추기, 성조 숫자로 병음 쓰기(ni3 hao3), 받아쓰기로 말하기, 두 글자 성조 고르기.</p>
+          <p><b>주 1회.</b> ‘주간 점검용 기록 복사’를 눌러 프로젝트 채팅에 “주간 점검”과 함께 붙여 주세요.</p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <!-- SESSION -->
+  <main id="v-session" class="view" hidden style="display:flex;flex-direction:column;gap:14px">
+    <section class="card" id="sesBox"></section>
+  </main>
+
+  <!-- CARDS -->
+  <main id="v-cards" class="view" hidden style="display:flex;flex-direction:column;gap:14px">
+    <section class="card" style="gap:10px">
+      <div class="seg" id="catSeg"><button data-c="">전체</button><button data-c="상담">상담</button><button data-c="일상">일상</button></div>
+      <select id="sceneSel"></select>
+      <label class="row small" for="hideZh"><input type="checkbox" id="hideZh"> 중국어 가리고 한국어만 보기 (말해 보고 확인)</label>
+    </section>
+    <section class="card" id="cardBox"></section>
+    <div class="row">
+      <button id="prevCard" class="grow">◀ 이전</button>
+      <span class="small" id="cardPos"></span>
+      <button id="nextCard" class="grow">다음 ▶</button>
+    </div>
+  </main>
+
+  <!-- TONE -->
+  <main id="v-tone" class="view" hidden style="display:flex;flex-direction:column;gap:14px">
+    <section class="card">
+      <h2>듣고 성조 고르기</h2>
+      <p class="sub">두 글자 단어를 듣고 성조 조합을 골라요. 단어는 1단계 문장에서 뽑았어요.</p>
+      <div class="row"><button class="primary" id="toneNext">새 문제</button><button id="tonePlay">▶ 다시 듣기</button><button id="toneSlow">🐢 느리게</button></div>
+      <div class="opts tone-opts" id="toneOpts"></div>
+      <div class="status" id="toneStatus">‘새 문제’를 누르세요.</div>
+      <p class="small" id="toneScore"></p>
+    </section>
+    <section class="card">
+      <h2>성조 변화 규칙</h2>
+      <div class="rule">
+        <b class="t3">3성+3성</b><span>앞의 3성이 2성처럼 올라가요. 你好 nǐ hǎo → ní hǎo. 병음은 원래대로 적어요.</span>
+        <b class="t3">반3성</b><span>3성 뒤에 1·2·4성이 오면 끝까지 올리지 않고 낮게만 눌러요. 请坐, 我是.</span>
+        <b class="t4">不</b><span>4성 앞에서 2성: 不要 bú yào, 不客气 bú kèqi. 다른 성조 앞에선 4성 그대로: 不好意思 bù hǎo.</span>
+        <b class="t1">一</b><span>4성 앞 2성: 一下 yíxià, 一共 yígòng. 1·2·3성 앞 4성: 一点 yìdiǎn. 숫자 세기·순서는 1성: 第一次 dì yī cì.</span>
+        <b class="t0">경성</b><span>짧고 가볍게. 什么 shénme, 名字 míngzi, 谢谢 xièxie, 了 le.</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- QUIZ -->
+  <main id="v-quiz" class="view" hidden style="display:flex;flex-direction:column;gap:14px">
+    <section class="card">
+      <h2>골라서 연습</h2>
+      <p class="sub">한 종류만 집중해서 10문제. 배운 문장 위주로 나오고, 배운 게 적으면 새 문장도 섞여요.</p>
+      <div class="seg" id="quizCat"><button data-c="">전체</button><button data-c="상담">상담</button><button data-c="일상">일상</button></div>
+      <div class="opts">
+        <button data-qt="listen">🎧 듣고 뜻 고르기</button>
+        <button data-qt="speak">🗣️ 받아쓰기로 말하기</button>
+        <button data-qt="write">✍️ 성조 숫자로 병음 쓰기</button>
+        <button data-qt="tiles">🧩 글자 조각 맞추기</button>
+        <button data-qt="wrong">🔁 틀린 문장만 다시</button>
+      </div>
+      <details>
+        <summary>받아쓰기 켜는 법</summary>
+        <p class="small">아이폰: 설정 → 일반 → 키보드 → 키보드 → 새로운 키보드 추가 → 중국어(간체) 병음. ‘받아쓰기 활성화’도 켜기. 입력칸에서 🌐로 중국어 키보드로 바꾸고 🎤를 눌러 말해요. PC: Windows 키 + H.</p>
+      </details>
+    </section>
+  </main>
+
+  <!-- ROLEPLAY -->
+  <main id="v-rp" class="view" hidden style="display:flex;flex-direction:column;gap:14px">
+    <section class="card">
+      <h2>정해진 대화로 연습</h2>
+      <div class="seg" id="rpSceneSeg"></div>
+      <label class="row small" for="rpHide"><input type="checkbox" id="rpHide"> 상대 말 글자 가리기 (듣기 연습)</label>
+      <div class="chat" id="rpChat"></div>
+      <div id="rpInputArea" hidden style="display:flex;flex-direction:column;gap:8px">
+        <div class="small" id="rpHint"></div>
+        <textarea id="rpInput" placeholder="중국어로 답하기 (받아쓰기 가능)"></textarea>
+        <div class="row"><button class="primary" id="rpSend">보내기</button><button id="rpShow">모범 답</button><button id="rpReplay">다시 듣기</button></div>
+      </div>
+      <button class="primary" id="rpStart">시작</button>
+      <div class="status" id="rpStatus" hidden></div>
+    </section>
+    <section class="card">
+      <h2>Claude와 자유 롤플레이</h2>
+      <p class="sub">Claude가 중국인 환자나 대화 상대가 돼요. 끝나면 틀린 표현과 성조 주의점을 정리해 줘요. 내 Claude 사용량을 써요.</p>
+      <select id="aiScene">
+        <option value="시술 상담">상담: 원하는 시술·피부 고민 (환자)</option>
+        <option value="시술 설명">상담: 시술 설명 듣는 환자</option>
+        <option value="시술 중">상담: 시술 중 (환자)</option>
+        <option value="기분·안부">일상: 기분·안부 (환자)</option>
+        <option value="자기소개">일상: 자기소개 (관광객)</option>
+        <option value="날씨·제주">일상: 날씨·제주 이야기 (관광객)</option>
+      </select>
+      <div class="seg" id="aiSpeed"><button data-s="easy" aria-pressed="true">쉬운 말</button><button data-s="natural">자연스러운 말</button></div>
+      <div class="chat" id="aiChat"></div>
+      <textarea id="aiInput" hidden placeholder="중국어로 답하기"></textarea>
+      <div class="row">
+        <button class="primary" id="aiStart">시작</button>
+        <button id="aiSend" hidden>보내기</button>
+        <button id="aiFeedback" hidden>끝내고 고칠 점 받기</button>
+      </div>
+      <div class="status" id="aiStatus" hidden></div>
+      <a class="btn primary" id="aiOpenArtifact" hidden href="https://claude.ai/artifact/2k2HSFCL7Zc5JLTK6yRZHo#rp" target="_blank" rel="noopener">Claude 롤플레이 열기 (Safari, 로그인 필요)</a>
+      <div class="row" id="aiSelf" hidden><span class="small">이번 대화는?</span><button data-self="pass">막힘없이 통과</button><button data-self="stuck">막힘 있었음</button></div>
+    </section>
+  </main>
+</div>
+
+<nav class="tabs" aria-label="화면">
+  <button data-v="home" aria-current="page"><span class="ic">🏠</span>홈</button>
+  <button data-v="cards"><span class="ic">🗂️</span>문장 카드</button>
+  <button data-v="tone"><span class="ic">〽️</span>성조</button>
+  <button data-v="quiz"><span class="ic">✅</span>연습</button>
+  <button data-v="rp"><span class="ic">💬</span>롤플레이</button>
+</nav>
+
+<script src="pinyin-pro.js"></script>
+<script>
+const DATA={"sentences":[{"id":1,"cat":"상담","scene":"인사·소개","ko":"안녕하세요, 오늘 시술해 드릴 의사예요.","zh":"您好，我是今天给您做治疗的医生。","py":"Nín hǎo, wǒ shì jīntiān gěi nín zuò zhìliáo de yīshēng.","kp":"닌 하오, 워 스 진티엔 게이 닌 쭈어 즈랴오 더 이성","tip":"给 3성은 반3성(낮게만). 治疗 4성+2성.","flag":"","review":"미검수","w":[[["Nín",2]],[["hǎo",3]],[["wǒ",3]],[["shì",4]],[["jīn",1],["tiān",1]],[["gěi",3]],[["nín",2]],[["zuò",4]],[["zhì",4],["liáo",2]],[["de",0]],[["yī",1],["shēng",1]]],"toneless":["nin","hao","wo","shi","jin","tian","gei","nin","zuo","zhi","liao","de","yi","sheng"]},{"id":2,"cat":"상담","scene":"인사·소개","ko":"저는 조 씨이고 피부과 의사예요.","zh":"我姓赵，是皮肤科医生。","py":"Wǒ xìng Zhào, shì pífūkē yīshēng.","kp":"워 싱 자오, 스 피푸커 이성","tip":"赵 4성: 위에서 아래로 뚝. 皮肤科 2-1-1.","flag":"","review":"미검수","w":[[["Wǒ",3]],[["xìng",4]],[["Zhào",4]],[["shì",4]],[["pí",2],["fū",1],["kē",1]],[["yī",1],["shēng",1]]],"toneless":["wo","xing","zhao","shi","pi","fu","ke","yi","sheng"]},{"id":3,"cat":"상담","scene":"인사·소개","ko":"앉으세요, 먼저 이야기 좀 나눠요.","zh":"请坐，我们先聊一聊。","py":"Qǐng zuò, wǒmen xiān liáo yi liáo.","kp":"칭 쭈어, 워먼 시엔 랴오 이 랴오","tip":"聊一聊: 가운데 一는 경성(짧고 가볍게).","flag":"","review":"미검수","w":[[["Qǐng",3]],[["zuò",4]],[["wǒ",3],["men",0]],[["xiān",1]],[["liáo",2]],[["yi",0]],[["liáo",2]]],"toneless":["qing","zuo","wo","men","xian","liao","yi","liao"]},{"id":4,"cat":"상담","scene":"인사·소개","ko":"제 중국어가 서툴러요. 천천히 말씀해 주세요.","zh":"我的中文不太好，请慢一点说。","py":"Wǒ de Zhōngwén bú tài hǎo, qǐng màn yìdiǎn shuō.","kp":"워 더 중원 부 타이 하오, 칭 만 이디엔 슈어","tip":"不太 → bú tài(不는 4성 앞 2성). 一点 → yìdiǎn(一는 3성 앞 4성).","flag":"","review":"미검수","w":[[["Wǒ",3]],[["de",0]],[["Zhōng",1],["wén",2]],[["bú",2]],[["tài",4]],[["hǎo",3]],[["qǐng",3]],[["màn",4]],[["yì",4],["diǎn",3]],[["shuō",1]]],"toneless":["wo","de","zhong","wen","bu","tai","hao","qing","man","yi","dian","shuo"]},{"id":5,"cat":"상담","scene":"인사·소개","ko":"다시 한번 말씀해 주세요.","zh":"请再说一遍。","py":"Qǐng zài shuō yí biàn.","kp":"칭 짜이 슈어 이 비엔","tip":"一遍 → yí biàn(一는 4성 앞 2성).","flag":"","review":"미검수","w":[[["Qǐng",3]],[["zài",4]],[["shuō",1]],[["yí",2]],[["biàn",4]]],"toneless":["qing","zai","shuo","yi","bian"]},{"id":6,"cat":"상담","scene":"인사·소개","ko":"통역 직원이 도와드릴 수 있어요.","zh":"翻译可以帮您。","py":"Fānyì kěyǐ bāng nín.","kp":"판이 커이 빵 닌","tip":"可以 3성+3성 → 可가 2성처럼(kéyǐ).","flag":"","review":"미검수","w":[[["Fān",1],["yì",4]],[["kě",3],["yǐ",3]],[["bāng",1]],[["nín",2]]],"toneless":["fan","yi","ke","yi","bang","nin"]},{"id":7,"cat":"상담","scene":"시술 상담","ko":"오늘 어떤 시술 받고 싶으세요?","zh":"今天想做什么项目？","py":"Jīntiān xiǎng zuò shénme xiàngmù?","kp":"진티엔 샹 쭈어 션머 샹무?","tip":"项目 = 시술 항목(미용 쪽에서 흔히 씀). 想은 반3성.","flag":"","review":"원어민 확인 필요","w":[[["Jīn",1],["tiān",1]],[["xiǎng",3]],[["zuò",4]],[["shén",2],["me",0]],[["xiàng",4],["mù",4]]],"toneless":["jin","tian","xiang","zuo","shen","me","xiang","mu"]},{"id":8,"cat":"상담","scene":"시술 상담","ko":"가장 신경 쓰이는 곳이 어디예요?","zh":"您最在意哪里？","py":"Nín zuì zàiyì nǎlǐ?","kp":"닌 쭈이 짜이이 나리?","tip":"哪里 3성+3성 → 哪가 2성처럼(nálǐ).","flag":"","review":"원어민 확인 필요","w":[[["Nín",2]],[["zuì",4]],[["zài",4],["yì",4]],[["nǎ",3],["lǐ",3]]],"toneless":["nin","zui","zai","yi","na","li"]},{"id":9,"cat":"상담","scene":"시술 상담","ko":"어떤 점을 개선하고 싶으세요?","zh":"您想改善什么？","py":"Nín xiǎng gǎishàn shénme?","kp":"닌 샹 가이산 션머?","tip":"想改 3성+3성 → 想이 2성처럼(xiáng gǎi).","flag":"","review":"미검수","w":[[["Nín",2]],[["xiǎng",3]],[["gǎi",3],["shàn",4]],[["shén",2],["me",0]]],"toneless":["nin","xiang","gai","shan","shen","me"]},{"id":10,"cat":"상담","scene":"시술 상담","ko":"전에 받아 본 시술 있으세요?","zh":"以前做过什么项目吗？","py":"Yǐqián zuòguo shénme xiàngmù ma?","kp":"이치엔 쭈어궈 션머 샹무 마?","tip":"过는 경성. 以前 3성+2성.","flag":"","review":"미검수","w":[[["Yǐ",3],["qián",2]],[["zuò",4],["guo",0]],[["shén",2],["me",0]],[["xiàng",4],["mù",4]],[["ma",0]]],"toneless":["yi","qian","zuo","guo","shen","me","xiang","mu","ma"]},{"id":11,"cat":"상담","scene":"시술 상담","ko":"마지막으로 받은 게 언제예요?","zh":"上次做是什么时候？","py":"Shàng cì zuò shì shénme shíhou?","kp":"샹 츠 쭈어 스 션머 스허우?","tip":"时候의 候는 경성.","flag":"","review":"미검수","w":[[["Shàng",4]],[["cì",4]],[["zuò",4]],[["shì",4]],[["shén",2],["me",0]],[["shí",2],["hou",0]]],"toneless":["shang","ci","zuo","shi","shen","me","shi","hou"]},{"id":12,"cat":"상담","scene":"시술 상담","ko":"자연스러운 효과를 원하세요?","zh":"您想要自然一点的效果吗？","py":"Nín xiǎng yào zìrán yìdiǎn de xiàoguǒ ma?","kp":"닌 샹 야오 쯔란 이디엔 더 샤오궈 마?","tip":"一点 → yìdiǎn. 效果 4성+3성.","flag":"","review":"미검수","w":[[["Nín",2]],[["xiǎng",3]],[["yào",4]],[["zì",4],["rán",2]],[["yì",4],["diǎn",3]],[["de",0]],[["xiào",4],["guǒ",3]],[["ma",0]]],"toneless":["nin","xiang","yao","zi","ran","yi","dian","de","xiao","guo","ma"]},{"id":13,"cat":"상담","scene":"시술 상담","ko":"다운타임(회복 기간)이 짧은 게 좋으세요?","zh":"您希望恢复期短一点吗？","py":"Nín xīwàng huīfùqī duǎn yìdiǎn ma?","kp":"닌 시왕 후이푸치 두안 이디엔 마?","tip":"短一点: 短은 반3성, 一点 → yìdiǎn.","flag":"","review":"원어민 확인 필요","w":[[["Nín",2]],[["xī",1],["wàng",4]],[["huī",1],["fù",4],["qī",1]],[["duǎn",3]],[["yì",4],["diǎn",3]],[["ma",0]]],"toneless":["nin","xi","wang","hui","fu","qi","duan","yi","dian","ma"]},{"id":14,"cat":"상담","scene":"피부 고민","ko":"피부 고민이 있으세요?","zh":"您有什么皮肤问题？","py":"Nín yǒu shénme pífū wèntí?","kp":"닌 여우 션머 피푸 원티?","tip":"有는 반3성. 问题 4성+2성.","flag":"","review":"미검수","w":[[["Nín",2]],[["yǒu",3]],[["shén",2],["me",0]],[["pí",2],["fū",1]],[["wèn",4],["tí",2]]],"toneless":["nin","you","shen","me","pi","fu","wen","ti"]},{"id":15,"cat":"상담","scene":"피부 고민","ko":"기미(색소)가 걱정이세요?","zh":"您是担心色斑吗？","py":"Nín shì dānxīn sèbān ma?","kp":"닌 스 딴신 써빤 마?","tip":"担心 1성+1성: 높고 평평하게 두 번.","flag":"","review":"원어민 확인 필요","w":[[["Nín",2]],[["shì",4]],[["dān",1],["xīn",1]],[["sè",4],["bān",1]],[["ma",0]]],"toneless":["nin","shi","dan","xin","se","ban","ma"]},{"id":16,"cat":"상담","scene":"피부 고민","ko":"모공이 좀 넓은 편이에요.","zh":"毛孔比较大。","py":"Máokǒng bǐjiào dà.","kp":"마오콩 비자오 따","tip":"孔比 3성+3성 → 孔이 2성처럼.","flag":"","review":"미검수","w":[[["Máo",2],["kǒng",3]],[["bǐ",3],["jiào",4]],[["dà",4]]],"toneless":["mao","kong","bi","jiao","da"]},{"id":17,"cat":"상담","scene":"피부 고민","ko":"여기 주름이 있네요.","zh":"这里有皱纹。","py":"Zhèlǐ yǒu zhòuwén.","kp":"저리 여우 저우원","tip":"有는 반3성. 皱纹 4성+2성.","flag":"","review":"미검수","w":[[["Zhè",4],["lǐ",3]],[["yǒu",3]],[["zhòu",4],["wén",2]]],"toneless":["zhe","li","you","zhou","wen"]},{"id":18,"cat":"상담","scene":"피부 고민","ko":"얼굴이 조금 처졌어요.","zh":"脸有点下垂。","py":"Liǎn yǒudiǎn xiàchuí.","kp":"리엔 여우디엔 시아추이","tip":"有点 3성+3성 → yóudiǎn. 脸은 반3성.","flag":"","review":"미검수","w":[[["Liǎn",3]],[["yǒu",3],["diǎn",3]],[["xià",4],["chuí",2]]],"toneless":["lian","you","dian","xia","chui"]},{"id":19,"cat":"상담","scene":"피부 고민","ko":"리프팅·탄력 효과를 원하세요?","zh":"您想要提拉紧致吗？","py":"Nín xiǎng yào tílā jǐnzhì ma?","kp":"닌 샹 야오 티라 진즈 마?","tip":"提拉 2성+1성. 紧致 3성+4성.","flag":"","review":"원어민 확인 필요","w":[[["Nín",2]],[["xiǎng",3]],[["yào",4]],[["tí",2],["lā",1]],[["jǐn",3],["zhì",4]],[["ma",0]]],"toneless":["nin","xiang","yao","ti","la","jin","zhi","ma"]},{"id":20,"cat":"상담","scene":"피부 고민","ko":"여드름 자국이 꽤 보여요.","zh":"痘印比较明显。","py":"Dòuyìn bǐjiào míngxiǎn.","kp":"떠우인 비자오 밍시엔","tip":"比较 3성+4성: 比는 반3성.","flag":"","review":"원어민 확인 필요","w":[[["Dòu",4],["yìn",4]],[["bǐ",3],["jiào",4]],[["míng",2],["xiǎn",3]]],"toneless":["dou","yin","bi","jiao","ming","xian"]},{"id":21,"cat":"상담","scene":"피부 고민","ko":"피부 상태가 좋으세요.","zh":"皮肤状态很好。","py":"Pífū zhuàngtài hěn hǎo.","kp":"피푸 좡타이 헌 하오","tip":"很好 3성+3성 → 很이 2성처럼.","flag":"","review":"미검수","w":[[["Pí",2],["fū",1]],[["zhuàng",4],["tài",4]],[["hěn",3]],[["hǎo",3]]],"toneless":["pi","fu","zhuang","tai","hen","hao"]},{"id":22,"cat":"상담","scene":"시술 설명","ko":"먼저 설명해 드릴게요.","zh":"我先给您说明一下。","py":"Wǒ xiān gěi nín shuōmíng yíxià.","kp":"워 시엔 게이 닌 슈어밍 이시아","tip":"一下 → yíxià(一는 4성 앞 2성).","flag":"","review":"미검수","w":[[["Wǒ",3]],[["xiān",1]],[["gěi",3]],[["nín",2]],[["shuō",1],["míng",2]],[["yí",2],["xià",4]]],"toneless":["wo","xian","gei","nin","shuo","ming","yi","xia"]},{"id":23,"cat":"상담","scene":"시술 설명","ko":"이 시술은 20분 정도 걸려요.","zh":"这个项目大概需要二十分钟。","py":"Zhège xiàngmù dàgài xūyào èrshí fēnzhōng.","kp":"저거 샹무 따까이 쉬야오 얼스 펀중","tip":"二十 4성+2성. 시간 숫자는 二十(èrshí).","flag":"","review":"미검수","w":[[["Zhè",4],["ge",0]],[["xiàng",4],["mù",4]],[["dà",4],["gài",4]],[["xū",1],["yào",4]],[["èr",4],["shí",2]],[["fēn",1],["zhōng",1]]],"toneless":["zhe","ge","xiang","mu","da","gai","xu","yao","er","shi","fen","zhong"]},{"id":24,"cat":"상담","scene":"시술 설명","ko":"먼저 마취크림 바르고 30분 기다려요.","zh":"先敷麻药，等三十分钟。","py":"Xiān fū máyào, děng sānshí fēnzhōng.","kp":"시엔 푸 마야오, 덩 산스 펀중","tip":"敷麻药(마취크림 바르기) 표현은 원어민 확인 필요.","flag":"","review":"원어민 확인 필요","w":[[["Xiān",1]],[["fū",1]],[["má",2],["yào",4]],[["děng",3]],[["sān",1],["shí",2]],[["fēn",1],["zhōng",1]]],"toneless":["xian","fu","ma","yao","deng","san","shi","fen","zhong"]},{"id":25,"cat":"상담","scene":"시술 설명","ko":"조금 아플 수 있어요.","zh":"会有一点疼。","py":"Huì yǒu yìdiǎn téng.","kp":"후이 여우 이디엔 텅","tip":"一点 → yìdiǎn(一는 3성 앞 4성).","flag":"","review":"미검수","w":[[["Huì",4]],[["yǒu",3]],[["yì",4],["diǎn",3]],[["téng",2]]],"toneless":["hui","you","yi","dian","teng"]},{"id":26,"cat":"상담","scene":"시술 설명","ko":"조금 뜨거울 수 있어요.","zh":"会有一点热。","py":"Huì yǒu yìdiǎn rè.","kp":"후이 여우 이디엔 러","tip":"热 4성. 一点 → yìdiǎn.","flag":"","review":"미검수","w":[[["Huì",4]],[["yǒu",3]],[["yì",4],["diǎn",3]],[["rè",4]]],"toneless":["hui","you","yi","dian","re"]},{"id":27,"cat":"상담","scene":"시술 설명","ko":"끝나고 조금 붉어질 수 있어요.","zh":"做完以后可能会有点红。","py":"Zuòwán yǐhòu kěnéng huì yǒudiǎn hóng.","kp":"쭈어완 이허우 커넝 후이 여우디엔 홍","tip":"有点 → yóudiǎn. 可能 3성+2성.","flag":"통역·서면 안내 함께","review":"미검수","w":[[["Zuò",4],["wán",2]],[["yǐ",3],["hòu",4]],[["kě",3],["néng",2]],[["huì",4]],[["yǒu",3],["diǎn",3]],[["hóng",2]]],"toneless":["zuo","wan","yi","hou","ke","neng","hui","you","dian","hong"]},{"id":28,"cat":"상담","scene":"시술 설명","ko":"보통 며칠이면 괜찮아져요.","zh":"一般几天就好了。","py":"Yìbān jǐ tiān jiù hǎo le.","kp":"이빤 지 티엔 지우 하오 러","tip":"一般 → yìbān(一는 1성 앞 4성).","flag":"통역·서면 안내 함께","review":"미검수","w":[[["Yì",4],["bān",1]],[["jǐ",3]],[["tiān",1]],[["jiù",4]],[["hǎo",3]],[["le",0]]],"toneless":["yi","ban","ji","tian","jiu","hao","le"]},{"id":29,"cat":"상담","scene":"시술 설명","ko":"알레르기 있으세요?","zh":"您对什么过敏吗？","py":"Nín duì shénme guòmǐn ma?","kp":"닌 뚜이 션머 궈민 마?","tip":"过敏 4성+3성.","flag":"통역·서면 안내 함께","review":"미검수","w":[[["Nín",2]],[["duì",4]],[["shén",2],["me",0]],[["guò",4],["mǐn",3]],[["ma",0]]],"toneless":["nin","dui","shen","me","guo","min","ma"]},{"id":30,"cat":"상담","scene":"시술 설명","ko":"궁금한 거 있으세요?","zh":"您有什么问题吗？","py":"Nín yǒu shénme wèntí ma?","kp":"닌 여우 션머 원티 마?","tip":"什么 么 경성, 吗 경성.","flag":"","review":"미검수","w":[[["Nín",2]],[["yǒu",3]],[["shén",2],["me",0]],[["wèn",4],["tí",2]],[["ma",0]]],"toneless":["nin","you","shen","me","wen","ti","ma"]},{"id":31,"cat":"상담","scene":"시술 중","ko":"누우세요.","zh":"请躺下。","py":"Qǐng tǎng xià.","kp":"칭 탕 시아","tip":"请躺 3성+3성 → 请이 2성처럼(qíng tǎng).","flag":"","review":"미검수","w":[[["Qǐng",3]],[["tǎng",3]],[["xià",4]]],"toneless":["qing","tang","xia"]},{"id":32,"cat":"상담","scene":"시술 중","ko":"눈을 감으세요.","zh":"请闭上眼睛。","py":"Qǐng bì shàng yǎnjing.","kp":"칭 삐 샹 옌징","tip":"眼睛의 睛은 경성.","flag":"","review":"미검수","w":[[["Qǐng",3]],[["bì",4]],[["shàng",4]],[["yǎn",3],["jing",0]]],"toneless":["qing","bi","shang","yan","jing"]},{"id":33,"cat":"상담","scene":"시술 중","ko":"아프세요?","zh":"疼吗？","py":"Téng ma?","kp":"텅 마?","tip":"疼 2성: 끝을 올려요. 吗는 경성.","flag":"","review":"미검수","w":[[["Téng",2]],[["ma",0]]],"toneless":["teng","ma"]},{"id":34,"cat":"상담","scene":"시술 중","ko":"아프면 말씀해 주세요.","zh":"疼的话请告诉我。","py":"Téng de huà qǐng gàosu wǒ.","kp":"텅 더 화 칭 까오수 워","tip":"告诉의 诉는 경성.","flag":"","review":"미검수","w":[[["Téng",2]],[["de",0]],[["huà",4]],[["qǐng",3]],[["gào",4],["su",0]],[["wǒ",3]]],"toneless":["teng","de","hua","qing","gao","su","wo"]},{"id":35,"cat":"상담","scene":"시술 중","ko":"괜찮으세요?","zh":"还好吗？","py":"Hái hǎo ma?","kp":"하이 하오 마?","tip":"还好 2성+3성. 吗는 경성.","flag":"","review":"미검수","w":[[["Hái",2]],[["hǎo",3]],[["ma",0]]],"toneless":["hai","hao","ma"]},{"id":36,"cat":"상담","scene":"시술 중","ko":"힘 빼세요.","zh":"放松。","py":"Fàngsōng.","kp":"팡쏭","tip":"放松 4성+1성.","flag":"","review":"미검수","w":[[["Fàng",4],["sōng",1]]],"toneless":["fang","song"]},{"id":37,"cat":"상담","scene":"시술 중","ko":"움직이지 마세요.","zh":"不要动。","py":"Bú yào dòng.","kp":"부 야오 똥","tip":"不要 → bú yào(不는 4성 앞 2성).","flag":"","review":"미검수","w":[[["Bú",2]],[["yào",4]],[["dòng",4]]],"toneless":["bu","yao","dong"]},{"id":38,"cat":"상담","scene":"시술 중","ko":"곧 끝나요.","zh":"马上就好。","py":"Mǎshàng jiù hǎo.","kp":"마샹 지우 하오","tip":"马上 3성+4성: 马는 반3성.","flag":"","review":"미검수","w":[[["Mǎ",3],["shàng",4]],[["jiù",4]],[["hǎo",3]]],"toneless":["ma","shang","jiu","hao"]},{"id":39,"cat":"상담","scene":"시술 후","ko":"다 됐어요. 거울 한번 보세요.","zh":"好了，请照一下镜子。","py":"Hǎo le, qǐng zhào yíxià jìngzi.","kp":"하오 러, 칭 자오 이시아 징즈","tip":"一下 → yíxià. 镜子의 子는 경성.","flag":"","review":"미검수","w":[[["Hǎo",3]],[["le",0]],[["qǐng",3]],[["zhào",4]],[["yí",2],["xià",4]],[["jìng",4],["zi",0]]],"toneless":["hao","le","qing","zhao","yi","xia","jing","zi"]},{"id":40,"cat":"상담","scene":"시술 후","ko":"오늘은 화장하지 마세요.","zh":"今天不要化妆。","py":"Jīntiān bú yào huàzhuāng.","kp":"진티엔 부 야오 화좡","tip":"不要 → bú yào.","flag":"통역·서면 안내 함께","review":"미검수","w":[[["Jīn",1],["tiān",1]],[["bú",2]],[["yào",4]],[["huà",4],["zhuāng",1]]],"toneless":["jin","tian","bu","yao","hua","zhuang"]},{"id":41,"cat":"일상","scene":"자기소개","ko":"저는 한국 사람이에요.","zh":"我是韩国人。","py":"Wǒ shì Hánguó rén.","kp":"워 스 한궈 런","tip":"韩国 2성+2성.","flag":"","review":"미검수","w":[[["Wǒ",3]],[["shì",4]],[["Hán",2],["guó",2]],[["rén",2]]],"toneless":["wo","shi","han","guo","ren"]},{"id":42,"cat":"일상","scene":"자기소개","ko":"만나서 반가워요.","zh":"很高兴认识您。","py":"Hěn gāoxìng rènshi nín.","kp":"헌 까오싱 런스 닌","tip":"认识의 识는 경성.","flag":"","review":"미검수","w":[[["Hěn",3]],[["gāo",1],["xìng",4]],[["rèn",4],["shi",0]],[["nín",2]]],"toneless":["hen","gao","xing","ren","shi","nin"]},{"id":43,"cat":"일상","scene":"자기소개","ko":"중국어 공부하고 있어요.","zh":"我在学中文。","py":"Wǒ zài xué Zhōngwén.","kp":"워 짜이 쉬에 중원","tip":"学 2성, 中文 1성+2성.","flag":"","review":"미검수","w":[[["Wǒ",3]],[["zài",4]],[["xué",2]],[["Zhōng",1],["wén",2]]],"toneless":["wo","zai","xue","zhong","wen"]},{"id":44,"cat":"일상","scene":"자기소개","ko":"어디서 오셨어요?","zh":"您从哪里来？","py":"Nín cóng nǎlǐ lái?","kp":"닌 충 나리 라이?","tip":"哪里 3성+3성 → 哪가 2성처럼.","flag":"","review":"미검수","w":[[["Nín",2]],[["cóng",2]],[["nǎ",3],["lǐ",3]],[["lái",2]]],"toneless":["nin","cong","na","li","lai"]},{"id":45,"cat":"일상","scene":"날씨·제주","ko":"오늘 날씨 좋네요.","zh":"今天天气很好。","py":"Jīntiān tiānqì hěn hǎo.","kp":"진티엔 티엔치 헌 하오","tip":"很好 3성+3성 → 很이 2성처럼.","flag":"","review":"미검수","w":[[["Jīn",1],["tiān",1]],[["tiān",1],["qì",4]],[["hěn",3]],[["hǎo",3]]],"toneless":["jin","tian","tian","qi","hen","hao"]},{"id":46,"cat":"일상","scene":"날씨·제주","ko":"오늘 바람이 세요.","zh":"今天风很大。","py":"Jīntiān fēng hěn dà.","kp":"진티엔 펑 헌 따","tip":"很大 3성+4성: 很은 반3성.","flag":"","review":"미검수","w":[[["Jīn",1],["tiān",1]],[["fēng",1]],[["hěn",3]],[["dà",4]]],"toneless":["jin","tian","feng","hen","da"]},{"id":47,"cat":"일상","scene":"날씨·제주","ko":"제주는 겨울에 별로 안 추워요.","zh":"济州冬天不太冷。","py":"Jìzhōu dōngtiān bú tài lěng.","kp":"지저우 똥티엔 부 타이 렁","tip":"不太 → bú tài.","flag":"","review":"미검수","w":[[["Jì",4],["zhōu",1]],[["dōng",1],["tiān",1]],[["bú",2]],[["tài",4]],[["lěng",3]]],"toneless":["ji","zhou","dong","tian","bu","tai","leng"]},{"id":48,"cat":"일상","scene":"날씨·제주","ko":"제주 처음 오셨어요?","zh":"您第一次来济州吗？","py":"Nín dì yī cì lái Jìzhōu ma?","kp":"닌 띠 이 츠 라이 지저우 마?","tip":"第一次: 순서를 말하는 一는 1성 그대로(yī).","flag":"","review":"미검수","w":[[["Nín",2]],[["dì",4]],[["yī",1]],[["cì",4]],[["lái",2]],[["Jì",4],["zhōu",1]],[["ma",0]]],"toneless":["nin","di","yi","ci","lai","ji","zhou","ma"]},{"id":49,"cat":"일상","scene":"날씨·제주","ko":"제주 바다 정말 예뻐요.","zh":"济州的海很漂亮。","py":"Jìzhōu de hǎi hěn piàoliang.","kp":"지저우 더 하이 헌 피아오량","tip":"海很 3성+3성 → 海가 2성처럼. 漂亮의 亮은 경성.","flag":"","review":"미검수","w":[[["Jì",4],["zhōu",1]],[["de",0]],[["hǎi",3]],[["hěn",3]],[["piào",4],["liang",0]]],"toneless":["ji","zhou","de","hai","hen","piao","liang"]},{"id":50,"cat":"일상","scene":"날씨·제주","ko":"제주에는 맛있는 게 많아요.","zh":"济州有很多好吃的。","py":"Jìzhōu yǒu hěn duō hǎochī de.","kp":"지저우 여우 헌 뚜어 하오츠 더","tip":"有很 3성+3성 → 有가 2성처럼. 好吃 3성+1성.","flag":"","review":"미검수","w":[[["Jì",4],["zhōu",1]],[["yǒu",3]],[["hěn",3]],[["duō",1]],[["hǎo",3],["chī",1]],[["de",0]]],"toneless":["ji","zhou","you","hen","duo","hao","chi","de"]},{"id":51,"cat":"일상","scene":"기분·안부","ko":"오늘 컨디션 어떠세요?","zh":"您今天感觉怎么样？","py":"Nín jīntiān gǎnjué zěnmeyàng?","kp":"닌 진티엔 간쥐에 쩐머양?","tip":"感觉 3성+2성: 感은 반3성. 怎么样의 么는 경성.","flag":"","review":"미검수","w":[[["Nín",2]],[["jīn",1],["tiān",1]],[["gǎn",3],["jué",2]],[["zěn",3],["me",0],["yàng",4]]],"toneless":["nin","jin","tian","gan","jue","zen","me","yang"]},{"id":52,"cat":"일상","scene":"기분·안부","ko":"피곤하지 않으세요?","zh":"累不累？","py":"Lèi bu lèi?","kp":"레이 부 레이?","tip":"累不累: 가운데 不는 경성.","flag":"","review":"미검수","w":[[["Lèi",4]],[["bu",0]],[["lèi",4]]],"toneless":["lei","bu","lei"]},{"id":53,"cat":"일상","scene":"기분·안부","ko":"여행 즐거우세요?","zh":"旅行开心吗？","py":"Lǚxíng kāixīn ma?","kp":"뤼싱 카이신 마?","tip":"旅 3성(반3성), ü 발음 주의.","flag":"","review":"미검수","w":[[["Lǚ",3],["xíng",2]],[["kāi",1],["xīn",1]],[["ma",0]]],"toneless":["lv","xing","kai","xin","ma"]},{"id":54,"cat":"일상","scene":"기분·안부","ko":"즐거워 보이세요.","zh":"您看起来很开心。","py":"Nín kàn qǐlai hěn kāixīn.","kp":"닌 칸 치라이 헌 카이신","tip":"起来의 来는 경성. 很开 3성+1성: 很은 반3성.","flag":"","review":"미검수","w":[[["Nín",2]],[["kàn",4]],[["qǐ",3],["lai",0]],[["hěn",3]],[["kāi",1],["xīn",1]]],"toneless":["nin","kan","qi","lai","hen","kai","xin"]},{"id":55,"cat":"일상","scene":"기분·안부","ko":"긴장하지 마세요.","zh":"别紧张。","py":"Bié jǐnzhāng.","kp":"비에 진장","tip":"别 2성 → 紧 3성(반3성) → 张 1성.","flag":"","review":"미검수","w":[[["Bié",2]],[["jǐn",3],["zhāng",1]]],"toneless":["bie","jin","zhang"]},{"id":56,"cat":"일상","scene":"기분·안부","ko":"피부가 정말 좋으세요!","zh":"您皮肤真好！","py":"Nín pífū zhēn hǎo!","kp":"닌 피푸 전 하오","tip":"真好 1성+3성: 好는 문장 끝 3성.","flag":"","review":"미검수","w":[[["Nín",2]],[["pí",2],["fū",1]],[["zhēn",1]],[["hǎo",3]]],"toneless":["nin","pi","fu","zhen","hao"]},{"id":57,"cat":"일상","scene":"감사·사과","ko":"감사합니다.","zh":"谢谢您。","py":"Xièxie nín.","kp":"시에시에 닌","tip":"두 번째 谢는 경성.","flag":"","review":"미검수","w":[[["Xiè",4],["xie",0]],[["nín",2]]],"toneless":["xie","xie","nin"]},{"id":58,"cat":"일상","scene":"감사·사과","ko":"천만에요.","zh":"不客气。","py":"Bú kèqi.","kp":"부 커치","tip":"不客气 → bú(不는 4성 앞 2성). 气는 경성.","flag":"","review":"미검수","w":[[["Bú",2]],[["kè",4],["qi",0]]],"toneless":["bu","ke","qi"]},{"id":59,"cat":"일상","scene":"감사·사과","ko":"오래 기다리게 해서 죄송해요.","zh":"对不起，让您久等了。","py":"Duìbuqǐ, ràng nín jiǔ děng le.","kp":"뚜이부치, 랑 닌 지우 덩 러","tip":"对不起의 不는 경성. 久等 3성+3성 → 久가 2성처럼.","flag":"","review":"미검수","w":[[["Duì",4],["bu",0],["qǐ",3]],[["ràng",4]],[["nín",2]],[["jiǔ",3]],[["děng",3]],[["le",0]]],"toneless":["dui","bu","qi","rang","nin","jiu","deng","le"]},{"id":60,"cat":"일상","scene":"감사·사과","ko":"즐거운 여행 되세요!","zh":"祝您旅途愉快！","py":"Zhù nín lǚtú yúkuài!","kp":"주 닌 뤼투 위콰이","tip":"旅 3성(반3성), ü 발음 주의.","flag":"","review":"미검수","w":[[["Zhù",4]],[["nín",2]],[["lǚ",3],["tú",2]],[["yú",2],["kuài",4]]],"toneless":["zhu","nin","lv","tu","yu","kuai"]}],"toneWords":[{"zh":"项目","py":"xiàng mù","t":[4,4]},{"zh":"治疗","py":"zhì liáo","t":[4,2]},{"zh":"医生","py":"yī shēng","t":[1,1]},{"zh":"皮肤","py":"pí fū","t":[2,1]},{"zh":"中文","py":"zhōng wén","t":[1,2]},{"zh":"翻译","py":"fān yì","t":[1,4]},{"zh":"以前","py":"yǐ qián","t":[3,2]},{"zh":"效果","py":"xiào guǒ","t":[4,3]},{"zh":"恢复","py":"huī fù","t":[1,4]},{"zh":"担心","py":"dān xīn","t":[1,1]},{"zh":"毛孔","py":"máo kǒng","t":[2,3]},{"zh":"比较","py":"bǐ jiào","t":[3,4]},{"zh":"皱纹","py":"zhòu wén","t":[4,2]},{"zh":"下垂","py":"xià chuí","t":[4,2]},{"zh":"明显","py":"míng xiǎn","t":[2,3]},{"zh":"状态","py":"zhuàng tài","t":[4,4]},{"zh":"说明","py":"shuō míng","t":[1,2]},{"zh":"大概","py":"dà gài","t":[4,4]},{"zh":"需要","py":"xū yào","t":[1,4]},{"zh":"分钟","py":"fēn zhōng","t":[1,1]},{"zh":"麻药","py":"má yào","t":[2,4]},{"zh":"可能","py":"kě néng","t":[3,2]},{"zh":"一般","py":"yì bān","t":[4,1]},{"zh":"过敏","py":"guò mǐn","t":[4,3]},{"zh":"问题","py":"wèn tí","t":[4,2]},{"zh":"放松","py":"fàng sōng","t":[4,1]},{"zh":"马上","py":"mǎ shàng","t":[3,4]},{"zh":"化妆","py":"huà zhuāng","t":[4,1]},{"zh":"韩国","py":"hán guó","t":[2,2]},{"zh":"高兴","py":"gāo xìng","t":[1,4]},{"zh":"学习","py":"xué xí","t":[2,2]},{"zh":"济州","py":"jì zhōu","t":[4,1]},{"zh":"天气","py":"tiān qì","t":[1,4]},{"zh":"冬天","py":"dōng tiān","t":[1,1]},{"zh":"感觉","py":"gǎn jué","t":[3,2]},{"zh":"旅行","py":"lǚ xíng","t":[3,2]},{"zh":"开心","py":"kāi xīn","t":[1,1]},{"zh":"紧张","py":"jǐn zhāng","t":[3,1]},{"zh":"旅途","py":"lǚ tú","t":[3,2]},{"zh":"愉快","py":"yú kuài","t":[2,4]},{"zh":"今天","py":"jīn tiān","t":[1,1]},{"zh":"改善","py":"gǎi shàn","t":[3,4]},{"zh":"自然","py":"zì rán","t":[4,2]},{"zh":"色斑","py":"sè bān","t":[4,1]},{"zh":"红色","py":"hóng sè","t":[2,4]}]};
+const isIOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1);
+(function(){
+const $=id=>document.getElementById(id);
+const SENT=DATA.sentences, BYID=Object.fromEntries(SENT.map(s=>[s.id,s]));
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+// ================= state =================
+const LKEY='zh-jeju-app-v1';
+function blank(){return {v:1,dataVer:2,updatedAt:0,sent:{},srs:{},xp:{},quiz:{tone:{c:0,n:0},listen:{c:0,n:0},speak:{c:0,n:0},write:{c:0,n:0},tiles:{c:0,n:0}},rp:[],days:{},settings:{slow:0.6,voice:'',newPerDay:3,goal:100}}}
+function norm(x){const b=blank();x=Object.assign(b,x);x.quiz=Object.assign(blank().quiz,x.quiz);x.settings=Object.assign(blank().settings,x.settings);x.srs=x.srs||{};x.xp=x.xp||{};if(x.dataVer!==2){x.sent={};x.srs={};x.dataVer=2}return x}
+let S=blank();
+try{const l=JSON.parse(localStorage.getItem(LKEY)||'null');if(l&&l.v===1)S=norm(l)}catch(e){}
+let db=null,dbDoc=null,saveTimer=null,saving=false,again=false;
+function syncMsg(t){$('syncMsg').textContent=t}
+function save(){
+  S.updatedAt=Date.now();
+  try{localStorage.setItem(LKEY,JSON.stringify(S))}catch(e){}
+  if(dbDoc){clearTimeout(saveTimer);saveTimer=setTimeout(pushDb,2500)}
+}
+async function pushDb(){
+  if(!dbDoc)return;if(saving){again=true;return}
+  saving=true;syncMsg('저장 중…');
+  try{await dbDoc.set({updatedAt:S.updatedAt,state:JSON.stringify(S)});syncMsg('저장됨 · 아이폰·PC 공유')}
+  catch(e){syncMsg('이 기기에만 저장됨')}
+  finally{saving=false;if(again){again=false;pushDb()}}
+}
+if(window.claude&&claude.use){
+  claude.use('db').then(async d=>{
+    if(!d){syncMsg('이 기기에만 저장됨');return}
+    db=d;dbDoc=d.doc('progress/main');
+    let done=false;const t=setTimeout(()=>{if(!done)syncMsg('이 기기에만 저장됨 (연결 지연)')},10000);
+    try{
+      const snap=await dbDoc.get();done=true;clearTimeout(t);
+      const r=snap.data&&snap.data();
+      if(r&&r.updatedAt>(S.updatedAt||0)){const st=JSON.parse(r.state);if(st&&st.v===1){S=norm(st);try{localStorage.setItem(LKEY,JSON.stringify(S))}catch(e){};renderAll()}}
+      else if(S.updatedAt&&(!r||r.updatedAt<S.updatedAt))pushDb();
+      syncMsg('저장됨 · 아이폰·PC 공유');
+    }catch(e){done=true;clearTimeout(t);syncMsg('이 기기에만 저장됨')}
+  }).catch(()=>syncMsg('이 기기에만 저장됨'));
+}else syncMsg('이 기기에만 저장됨');
+
+function sst(id){return S.sent[id]||(S.sent[id]={s:0,c:0,w:0,last:''})}
+function markSentence(id,ok){const x=sst(id);if(ok){x.s++;x.c++}else{x.s=0;x.w++}x.last=today();S.days[today()]=(S.days[today()]||0)+1;save()}
+const learned=()=>SENT.filter(s=>(S.sent[s.id]||{}).s>=3).length;
+const pct=q=>q.n?Math.round(100*q.c/q.n)+'%':'–';
+
+// ================= speech =================
+const hasSS='speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;
+let zhVoices=[];
+function loadVoices(){
+  if(!hasSS)return;
+  const all=speechSynthesis.getVoices();
+  const zh=all.filter(v=>/^zh|cmn/i.test(v.lang));
+  const cn=zh.filter(v=>/CN|Hans/i.test(v.lang));
+  zhVoices=[...cn,...zh.filter(v=>!cn.includes(v))];
+  const sel=$('voiceSel');sel.textContent='';
+  if(!zhVoices.length){sel.append(el('option','',all.length?'중국어 음성 없음 (기본 음성)':'재생 버튼을 누르면 목록을 다시 불러와요'));return}
+  zhVoices.forEach(v=>{const o=el('option','',v.name+' ('+v.lang+')');o.value=v.name;sel.append(o)});
+  if(S.settings.voice&&zhVoices.some(v=>v.name===S.settings.voice))sel.value=S.settings.voice;
+}
+if(hasSS){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+$('voiceSel').onchange=()=>{S.settings.voice=$('voiceSel').value;save()};
+function speak(text,rate,onEnd){
+  if(!hasSS){onEnd&&onEnd();return}
+  try{speechSynthesis.cancel();if(!zhVoices.length)loadVoices();
+    const u=new SpeechSynthesisUtterance(text);u.lang='zh-CN';u.rate=rate||0.95;
+    const v=zhVoices.find(v=>v.name===S.settings.voice)||zhVoices[0];if(v)u.voice=v;
+    u.onend=()=>onEnd&&onEnd();u.onerror=()=>onEnd&&onEnd();
+    speechSynthesis.speak(u);
+  }catch(e){onEnd&&onEnd()}
+}
+const slow=()=>S.settings.slow||0.6;
+function renderSlowSeg(){document.querySelectorAll('#slowSeg button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.r===slow())))}
+document.querySelectorAll('#slowSeg button').forEach(b=>b.onclick=()=>{S.settings.slow=+b.dataset.r;save();renderSlowSeg()});
+
+// ================= grading (sounds, not characters) =================
+const PP=window.pinyinPro;
+function sylOf(text){
+  const han=(text||'').replace(/[^\p{Script=Han}a-zA-Z]/gu,'');
+  if(!han)return [];
+  if(PP&&PP.pinyin)return PP.pinyin(han,{type:'array',toneType:'none'}).map(s=>s.toLowerCase().replace(/ü/g,'v'));
+  return [...han];
+}
+function lcsHit(a,b){const m=a.length,n=b.length,d=Array.from({length:m+1},()=>new Array(n+1).fill(0));
+  for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=a[i-1]===b[j-1]?d[i-1][j-1]+1:Math.max(d[i-1][j],d[i][j-1]);
+  const hit=new Array(m).fill(false);let i=m,j=n;
+  while(i>0&&j>0){if(a[i-1]===b[j-1]){hit[i-1]=true;i--;j--}else if(d[i-1][j]>=d[i][j-1])i--;else j--}
+  return {len:d[m][n],hit}}
+function gradeSpeech(s,input){
+  const usePP=!!(PP&&PP.pinyin);
+  const target=usePP?s.toneless:[...s.zh.replace(/[^\p{Script=Han}]/gu,'')];
+  const got=sylOf(input);
+  const r=lcsHit(target,got);
+  const score=Math.round(100*r.len/Math.max(target.length,got.length,1));
+  const charsSame=s.zh.replace(/[^\p{Script=Han}]/gu,'')===(input||'').replace(/[^\p{Script=Han}]/gu,'');
+  return {score,hit:r.hit,usePP,charsSame,flat:s.w.flat()};
+}
+function renderGrade(box,s,g){
+  box.textContent='';
+  box.append(el('div','', (g.score>=85?'✓ 통했어요':'△ 다시 해 봐요')+' · 소리 일치 '+g.score+'점'+(g.charsSame?' (글자까지 같음)':'')));
+  const d=el('div','diff');
+  g.flat.forEach(([syl,t],i)=>{const sp=el('span',g.hit[i]?'m':'x',syl);d.append(sp)});
+  box.append(d);
+  box.append(el('div','small',g.usePP?'초록 = 맞게 들린 음절, 빨강 = 빠지거나 다르게 들린 음절. 같은 소리의 다른 글자로 받아써져도 맞은 걸로 쳐요. 성조는 여기서 확인되지 않으니 성조 연습과 녹음 비교로 확인하세요.':'(병음 변환을 못 불러와서 글자로만 비교했어요)'));
+}
+
+// ================= pinyin render =================
+function pyNode(s,hideable){
+  const box=el('div','py'+(hideable?' hideable':''));
+  s.w.forEach(word=>{const w=el('span','w');word.forEach(([syl,t])=>w.append(el('span','t'+t,syl)));box.append(w)});
+  return box;
+}
+function badges(s){
+  const r=el('div','row');
+  r.append(el('span','badge',s.cat+' · '+s.scene));
+  if(s.review==='원어민 확인 필요')r.append(el('span','badge warn','원어민 확인 필요'));
+  else if(s.review==='검수 완료')r.append(el('span','badge ok','검수 완료'));
+  else r.append(el('span','badge','미검수'));
+  if(s.flag)r.append(el('span','badge bad','통역·서면 안내 함께'));
+  const x=S.sent[s.id];if(x&&x.s>=3)r.append(el('span','badge ok','외움'));
+  return r;
+}
+
+// ================= navigation =================
+const VIEWS=['home','cards','tone','quiz','rp','session'];
+function show(v){
+  if(!VIEWS.includes(v))v='home';
+  VIEWS.forEach(x=>$('v-'+x).hidden=x!==v);
+  document.querySelectorAll('nav.tabs button').forEach(b=>{if(b.dataset.v===v)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+  if(v!=='session'){handsStop();SES=null}
+  if(hasSS)speechSynthesis.cancel();
+  if(v==='home')renderHome();
+  if(v==='cards')renderCard();
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.v==='home'?'':b.dataset.v;show(b.dataset.v)});
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)||'home'));
+
+// ================= routine / srs =================
+const fmt=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return fmt(d)};
+const IV=[0,1,2,4,7,14,30,60];
+function srsAnswer(id,ok){const x=S.srs[id]||(S.srs[id]={lv:0,due:today()});
+  if(ok){x.lv=Math.min(x.lv+1,IV.length-1);x.due=addDays(IV[x.lv])}else{x.lv=Math.max(0,x.lv-2);x.due=today()}}
+const started=()=>SENT.filter(s=>S.srs[s.id]);
+const dueList=()=>SENT.filter(s=>S.srs[s.id]&&S.srs[s.id].due<=today()).sort((a,b)=>S.srs[a.id].due<S.srs[b.id].due?-1:S.srs[a.id].due>S.srs[b.id].due?1:S.srs[a.id].lv-S.srs[b.id].lv);
+function nextNew(n){
+  const fresh=SENT.filter(s=>!S.srs[s.id]);const a=fresh.filter(s=>s.cat==='상담'),b=fresh.filter(s=>s.cat==='일상');const out=[];
+  let k=0;while(out.length<n&&(a.length||b.length)){const pickB=(k%3===2&&b.length)||!a.length;out.push((pickB?b:a).shift());k++}return out;
+}
+function weakest(n,exclude){return started().filter(s=>!(exclude||[]).includes(s)).sort((x,y)=>(S.srs[x.id].lv-S.srs[y.id].lv)||((S.sent[y.id]||{w:0}).w-(S.sent[x.id]||{w:0}).w)).slice(0,n)}
+function addXp(n){S.xp[today()]=(S.xp[today()]||0)+n}
+function streak(){let d=new Date(),n=0;if(!(S.xp[fmt(d)]>0))d.setDate(d.getDate()-1);while(S.xp[fmt(d)]>0){n++;d.setDate(d.getDate()-1)}return n}
+const sylCount=s=>s.w.flat().length;
+const MODE_TYPES={routine:['listen','tiles','write','speak'],speak:['speak','listen'],listen:['listen','tiles'],quiet:['read','tiles','write']};
+function chooseType(s,mode,counts){
+  const lv=(S.srs[s.id]||{lv:0}).lv;
+  let c=MODE_TYPES[mode]||MODE_TYPES.routine;
+  if(mode==='routine')c=lv<=1?['listen','tiles']:lv<=3?['tiles','write','listen','speak']:['speak','write','listen'];
+  c=c.filter(t=>t!=='write'||sylCount(s)<=8);
+  if(!c.length)c=['listen'];
+  return c.slice().sort((a,b)=>(counts[a]||0)-(counts[b]||0))[0];
+}
+function buildRoutine(){
+  const items=[];const counts={};
+  nextNew(S.settings.newPerDay).forEach(s=>{items.push({t:'learn',s});items.push({t:'listen',s,fresh:true})});
+  let rev=dueList().filter(s=>!items.some(i=>i.s===s)).slice(0,12);
+  if(rev.length<4)rev=rev.concat(weakest(4-rev.length,rev.concat(items.map(i=>i.s))));
+  rev.forEach(s=>{const t=chooseType(s,'routine',counts);counts[t]=(counts[t]||0)+1;items.push({t,s})});
+  const fresh=items.filter(i=>i.fresh).map(i=>i.s);
+  fresh.forEach((s,i)=>{let t=['tiles','speak','write'][i%3];if(t==='write'&&sylCount(s)>8)t='tiles';counts[t]=(counts[t]||0)+1;items.push({t,s,fresh:true})});
+  if(!counts.speak&&(rev.length||fresh.length)){items.push({t:'speak',s:rev[0]||fresh[0]})}
+  const tw=()=>({t:'toneword',w:TW[Math.floor(Math.random()*TW.length)]});
+  items.splice(Math.min(items.length,4),0,tw());items.push(tw());
+  return items;
+}
+function buildQuick(mode){
+  const counts={};let pool=dueList().slice(0,5);
+  if(pool.length<5)pool=pool.concat(weakest(5-pool.length,pool));
+  const items=[];
+  if(pool.length<3){const n=nextNew(1)[0];if(n){items.push({t:'learn',s:n});items.push({t:mode==='quiet'?'read':'listen',s:n,fresh:true})}}
+  pool.forEach(s=>{const t=chooseType(s,mode,counts);counts[t]=(counts[t]||0)+1;items.push({t,s})});
+  if(mode!=='quiet')while(items.length<5)items.push({t:'toneword',w:TW[Math.floor(Math.random()*TW.length)]});
+  else while(items.length<5){const s=SENT[Math.floor(Math.random()*SENT.length)];if(S.srs[s.id]||items.length>=3)items.push({t:'tiles',s});else break}
+  return items.slice(0,6);
+}
+function renderHome(){
+  $('homeDate').textContent=today();
+  const xp=S.xp[today()]||0,goal=S.settings.goal;
+  $('xpLine').textContent=xp+' / '+goal+' XP'+(xp>=goal?' 달성!':'');$('xpBar').style.width=Math.min(100,100*xp/goal)+'%';
+  $('streakB').textContent='🔥 '+streak()+'일 연속';
+  const nn=nextNew(S.settings.newPerDay).length,dd=dueList().length;
+  $('routineInfo').textContent='새 문장 '+nn+'개 · 복습할 문장 '+dd+'개 · 약 '+Math.max(5,Math.round((nn*2+Math.min(dd,12)+2)*0.7))+'분';
+  const n=learned();$('learnedN').textContent=n+' / '+SENT.length;$('learnedBar').style.width=(100*n/SENT.length)+'%';
+  $('stStarted').textContent=started().length+' / '+SENT.length;
+  $('stTone').textContent=pct(S.quiz.tone);$('stListen').textContent=pct(S.quiz.listen);$('stSpeak').textContent=pct(S.quiz.speak);$('stWrite').textContent=pct(S.quiz.write);
+  const rpN=S.rp.length,rpP=S.rp.filter(r=>r.result==='pass').length;$('stRp').textContent=rpN?rpP+' / '+rpN+'회':'–';
+  const wl=$('wrongList');wl.textContent='';
+  const wrong=SENT.filter(s=>{const x=S.sent[s.id];return x&&x.w>0&&x.s<3}).sort((a,b)=>(S.sent[b.id].w-S.sent[b.id].s)-(S.sent[a.id].w-S.sent[a.id].s)).slice(0,8);
+  if(!wrong.length)wl.append(el('p','small','아직 틀린 문장이 없어요. 틀린 문장이 여기에 모여요.'));
+  wrong.forEach(s=>{const b=el('button');b.append(el('span','zh',s.zh),el('span','small',s.ko+' · 틀림 '+S.sent[s.id].w+'번'));b.onclick=()=>{openCard(s.id)};wl.append(b)});
+  renderSlowSeg();
+  document.querySelectorAll('#newSeg button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.n===S.settings.newPerDay)));
+  document.querySelectorAll('#goalSeg button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.g===S.settings.goal)));
+}
+document.querySelectorAll('#newSeg button').forEach(b=>b.onclick=()=>{S.settings.newPerDay=+b.dataset.n;save();renderHome()});
+document.querySelectorAll('#goalSeg button').forEach(b=>b.onclick=()=>{S.settings.goal=+b.dataset.g;save();renderHome()});
+$('routineBtn').onclick=()=>runSession(buildRoutine(),'오늘의 루틴','routine');
+document.querySelectorAll('[data-quick]').forEach(b=>b.onclick=()=>{const m=b.dataset.quick;if(m==='hands')startHands();else runSession(buildQuick(m),'짜투리 1분',m)});
+$('copyWeekly').onclick=()=>{
+  const last7=[...Array(7)].map((_,i)=>addDays(-i)).reverse();
+  const lines=['[중국어 앱 기록] '+today(),
+   '연속 학습일: '+streak()+'일 · 최근 7일 XP: '+last7.map(d=>d.slice(5)+' '+(S.xp[d]||0)).join(', '),
+   '배운 문장: '+started().length+' / '+SENT.length+' · 외운 문장(3연속 정답): '+learned()+' (상담 '+SENT.filter(s=>s.cat==='상담'&&(S.sent[s.id]||{}).s>=3).length+', 일상 '+SENT.filter(s=>s.cat==='일상'&&(S.sent[s.id]||{}).s>=3).length+')',
+   '성조 듣기: '+pct(S.quiz.tone)+' ('+S.quiz.tone.c+'/'+S.quiz.tone.n+')',
+   '듣기: '+pct(S.quiz.listen)+' ('+S.quiz.listen.c+'/'+S.quiz.listen.n+')',
+   '말하기: '+pct(S.quiz.speak)+' ('+S.quiz.speak.c+'/'+S.quiz.speak.n+')',
+   '병음 쓰기: '+pct(S.quiz.write)+' ('+S.quiz.write.c+'/'+S.quiz.write.n+') · 글자 맞추기: '+pct(S.quiz.tiles),
+   '롤플레이: '+(S.rp.slice(-5).map(r=>r.date.slice(5)+' '+r.scene+' '+(r.result==='pass'?'통과':r.result==='stuck'?'막힘':'기록 없음')).join(' / ')||'없음'),
+   '자주 틀린 문장: '+SENT.filter(s=>(S.sent[s.id]||{}).w>0).sort((a,b)=>S.sent[b.id].w-S.sent[a.id].w).slice(0,5).map(s=>s.zh+'('+S.sent[s.id].w+')').join(' ')];
+  const box=$('weeklyBox');box.hidden=false;box.value=lines.join('\n');
+  try{navigator.clipboard.writeText(box.value).then(()=>{$('copyWeekly').textContent='복사했어요'},()=>box.select())}catch(e){box.select()}
+};
+
+// ================= cards =================
+let cardCat='',cardScene='',cardIdx=0,recUrl=null;
+function cardList(){return SENT.filter(s=>(!cardCat||s.cat===cardCat)&&(!cardScene||s.scene===cardScene))}
+function renderSceneSel(){
+  const scenes=[...new Set(SENT.filter(s=>!cardCat||s.cat===cardCat).map(s=>s.scene))];
+  const sel=$('sceneSel');sel.textContent='';sel.append(Object.assign(el('option','','모든 장면'),{value:''}));
+  scenes.forEach(sc=>{const o=el('option','',sc);o.value=sc;sel.append(o)});
+  if(!scenes.includes(cardScene))cardScene='';sel.value=cardScene;
+  document.querySelectorAll('#catSeg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.c===cardCat)));
+}
+document.querySelectorAll('#catSeg button').forEach(b=>b.onclick=()=>{cardCat=b.dataset.c;cardIdx=0;renderSceneSel();renderCard()});
+$('sceneSel').onchange=()=>{cardScene=$('sceneSel').value;cardIdx=0;renderCard()};
+$('hideZh').onchange=()=>renderCard();
+$('prevCard').onclick=()=>{const L=cardList();cardIdx=(cardIdx-1+L.length)%L.length;renderCard()};
+$('nextCard').onclick=()=>{const L=cardList();cardIdx=(cardIdx+1)%L.length;renderCard()};
+function openCard(id){cardCat='';cardScene='';renderSceneSel();cardIdx=SENT.findIndex(s=>s.id===id);location.hash='cards';show('cards')}
+function renderCard(){
+  const L=cardList();if(cardIdx>=L.length)cardIdx=0;const s=L[cardIdx];const box=$('cardBox');box.textContent='';
+  $('cardPos').textContent=(cardIdx+1)+' / '+L.length;
+  if(!s)return;
+  const hide=$('hideZh').checked;
+  box.append(badges(s));
+  box.append(el('div','ko',s.ko));
+  const zhWrap=el('div','');zhWrap.style.display='flex';zhWrap.style.flexDirection='column';zhWrap.style.gap='4px';
+  zhWrap.append(el('div','big-zh',s.zh),pyNode(s,false),el('div','kp','한글 발음(참고용): '+s.kp),el('div','tip','성조: '+s.tip));
+  if(hide){zhWrap.hidden=true;const r=el('button','','중국어 보기');r.onclick=()=>{zhWrap.hidden=false;r.remove()};box.append(r)}
+  box.append(zhWrap);
+  const r=el('div','row');
+  const b1=el('button','primary','🐢 느리게');b1.onclick=()=>speak(s.zh,slow());
+  const b2=el('button','primary','▶ 보통');b2.onclick=()=>speak(s.zh,0.95);
+  r.append(b1,b2);box.append(r);
+  // recording compare
+  const rec=el('div','');rec.style.display='flex';rec.style.flexDirection='column';rec.style.gap='8px';
+  const lab=el('label','btn file-btn','🎙️ 내 발음 녹음 (카메라로 짧게)');const inp=document.createElement('input');inp.type='file';inp.accept='video/*';inp.setAttribute('capture','user');inp.id='recIn';lab.htmlFor='recIn';lab.append(inp);
+  const media=document.createElement('video');media.controls=true;media.setAttribute('playsinline','');media.hidden=true;media.style.maxHeight='160px';
+  const cmp=el('button','','원어민 → 내 녹음 이어 듣기');cmp.hidden=true;
+  inp.onchange=()=>{const f=inp.files&&inp.files[0];if(!f)return;if(recUrl)URL.revokeObjectURL(recUrl);recUrl=URL.createObjectURL(f);media.src=recUrl;media.hidden=false;cmp.hidden=false};
+  cmp.onclick=()=>speak(s.zh,0.9,()=>setTimeout(()=>{try{media.currentTime=0;const p=media.play();p&&p.catch(()=>{})}catch(e){}},350));
+  rec.append(el('div','small','아이폰 카메라가 열리면 문장을 말하고 ‘비디오 사용’을 누르세요. 화면은 안 봐도 돼요.'),lab,media,cmp);
+  box.append(rec);
+}
+
+// ================= tone quiz =================
+const TW=DATA.toneWords;const TN=['','1성','2성','3성','4성'];const TM=['','ˉ','ˊ','ˇ','ˋ'];
+let toneQ=null,toneSess={c:0,n:0};
+function comboLabel(t){return t.map(x=>TN[x]+' '+TM[x]).join(' + ')}
+function toneOptions(w){const key=w.t.join('');const set=new Set([key]);const opts=[w.t];
+  let guard=0;while(opts.length<4&&guard++<60){
+    const c=Math.random()<0.6?w.t.map((x,i,a)=>i===Math.floor(Math.random()*a.length)?1+Math.floor(Math.random()*4):x):w.t.map(()=>1+Math.floor(Math.random()*4));
+    const k=c.join('');if(!set.has(k)){set.add(k);opts.push(c)}}
+  return shuffle(opts)}
+$('toneNext').onclick=()=>{
+  const w=TW[Math.floor(Math.random()*TW.length)];const key=w.t.join('');const opts=toneOptions(w);
+  toneQ={w,answered:false};
+  const box=$('toneOpts');box.textContent='';
+  opts.forEach(o=>{const b=el('button','',comboLabel(o));b.onclick=()=>{
+    if(toneQ.answered)return;toneQ.answered=true;const ok=o.join('')===key;
+    b.classList.add(ok?'right':'wrong');if(!ok)[...box.children].forEach(x=>{if(x.textContent===comboLabel(w.t))x.classList.add('right')});
+    S.quiz.tone.n++;if(ok)S.quiz.tone.c++;toneSess.n++;if(ok)toneSess.c++;S.days[today()]=(S.days[today()]||0)+1;save();
+    const st=$('toneStatus');st.className='status '+(ok?'ok':'bad');st.textContent=(ok?'✓ 정답! ':'✗ 정답은 '+comboLabel(w.t)+'. ')+w.zh+' '+w.py;
+    $('toneScore').textContent='이번 연습 '+toneSess.c+' / '+toneSess.n+' · 전체 정답률 '+pct(S.quiz.tone);
+  };box.append(b)});
+  const st=$('toneStatus');st.className='status';st.textContent='듣고 성조 조합을 고르세요.';
+  speak(w.zh,0.8);
+};
+$('tonePlay').onclick=()=>{if(toneQ)speak(toneQ.w.zh,0.8)};
+$('toneSlow').onclick=()=>{if(toneQ)speak(toneQ.w.zh,0.5)};
+
+// ================= session engine =================
+let quizCat='',SES=null,HF=null;
+document.querySelectorAll('#quizCat button').forEach(b=>b.onclick=()=>{quizCat=b.dataset.c;document.querySelectorAll('#quizCat button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))});
+document.querySelector('#quizCat button').setAttribute('aria-pressed','true');
+document.querySelectorAll('[data-qt]').forEach(b=>b.onclick=()=>{
+  const t=b.dataset.qt;let pool=started().filter(s=>!quizCat||s.cat===quizCat);
+  if(t==='wrong'){pool=pool.filter(s=>{const x=S.sent[s.id];return x&&x.w>0&&x.s<3});if(!pool.length){alertBox('다시 볼 틀린 문장이 없어요.');return}
+    runSession(shuffle(pool).slice(0,10).map(s=>({t:['listen','tiles','speak'][Math.floor(Math.random()*3)],s})),'틀린 문장 다시','routine');return}
+  if(t==='write')pool=pool.filter(s=>sylCount(s)<=8);
+  pool=pool.sort((a,b)=>S.srs[a.id].lv-S.srs[b.id].lv).slice(0,10);
+  if(pool.length<10){let extra=SENT.filter(s=>(!quizCat||s.cat===quizCat)&&!pool.includes(s)&&(t!=='write'||sylCount(s)<=8));pool=pool.concat(extra.slice(0,10-pool.length))}
+  runSession(shuffle(pool).map(s=>({t,s})),{listen:'듣고 뜻 고르기',speak:'받아쓰기로 말하기',write:'병음 쓰기',tiles:'글자 조각 맞추기'}[t],'routine');
+});
+function alertBox(msg){const b=$('sesBox');show('session');b.textContent='';b.append(el('p','',msg));const r=el('button','primary','돌아가기');r.onclick=()=>{location.hash='';show('home')};b.append(r)}
+function runSession(items,title,mode){
+  if(!items.length){alertBox('지금 낼 문제가 없어요.');return}
+  SES={items,i:0,c:0,n:0,xp:0,title,mode,retried:new Set(),answered:false};show('session');renderItem();
+}
+const TYPE_NAME={learn:'새 문장',listen:'듣기',read:'읽기',tiles:'글자 맞추기',write:'병음 쓰기',speak:'말하기',toneword:'성조'};
+function sesHead(box,it){
+  const head=el('div','row');head.style.justifyContent='space-between';
+  head.append(el('span','small',SES.title+' · '+TYPE_NAME[it.t]+' · '+(SES.i+1)+' / '+SES.items.length));
+  const quit=el('button','ghost','그만');quit.style.minHeight='32px';quit.style.padding='2px 10px';quit.onclick=()=>endSession(true);head.append(quit);
+  const bar=el('div','bar');const i=el('i');i.style.width=(100*SES.i/SES.items.length)+'%';bar.append(i);
+  box.append(head,bar);
+}
+function answer(it,ok,opts){
+  if(SES.answered)return;SES.answered=true;
+  const q={listen:'listen',read:'listen',speak:'speak',write:'write',tiles:'tiles',toneword:'tone'}[it.t];
+  if(q){S.quiz[q].n++;if(ok)S.quiz[q].c++}
+  SES.n++;if(ok)SES.c++;
+  const g=ok?10:2;SES.xp+=g;addXp(g);
+  if(it.s){if(!it.fresh||ok)srsAnswer(it.s.id,ok);else srsAnswer(it.s.id,false);markSentence(it.s.id,ok);
+    if(!ok&&!SES.retried.has(it.s.id)){SES.retried.add(it.s.id);SES.items.push({t:it.t==='speak'?'speak':it.t,s:it.s})}}
+  else save();
+}
+function nextBtn(box,label){const n=el('button','primary',label||(SES.i+1<SES.items.length?'다음':'끝내기'));n.onclick=()=>{SES.i++;SES.answered=false;if(SES.i>=SES.items.length)endSession();else renderItem()};box.append(n);setTimeout(()=>n.scrollIntoView({block:'nearest',behavior:'smooth'}),50);return n}
+function endSession(quit){
+  const box=$('sesBox');box.textContent='';if(hasSS)speechSynthesis.cancel();
+  if(!SES){show('home');return}
+  box.append(el('h2','',quit?'여기까지 했어요':'끝! 수고했어요'));
+  box.append(el('p','',SES.n+'문제 중 '+SES.c+'개 정답 · +'+SES.xp+' XP'));
+  const xp=S.xp[today()]||0;box.append(el('p','sub','오늘 '+xp+' / '+S.settings.goal+' XP'+(xp>=S.settings.goal?' · 오늘 목표 달성! 🔥 '+streak()+'일 연속':'')));
+  const seen=[...new Set(SES.items.slice(0,Math.max(SES.i,1)).filter(i=>i.s).map(i=>i.s))];
+  if(seen.length){const l=el('div','list');seen.forEach(s=>{const x=S.srs[s.id];const bt=el('button');bt.append(el('span','zh',s.zh),el('span','small',s.ko+(x?' · 다음 복습 '+(x.due<=today()?'오늘':x.due.slice(5)):'')));bt.onclick=()=>openCard(s.id);l.append(bt)});box.append(l)}
+  const r=el('div','row');const h=el('button','primary','홈으로');h.onclick=()=>{location.hash='';show('home')};
+  const q=el('button','','1분 더 (같은 상황)');q.onclick=()=>{const m=SES&&SES.mode;runSession(buildQuick(m==='routine'?'speak':m),'짜투리 1분',m==='routine'?'speak':m)};
+  r.append(h,q);box.append(r);SES=null;save();
+}
+function revealBlock(s){const d=el('div','');d.style.display='flex';d.style.flexDirection='column';d.style.gap='4px';d.append(el('div','big-zh',s.zh),pyNode(s),el('div','ko',s.ko),el('div','kp',s.kp),el('div','tip','성조: '+s.tip));return d}
+function audioRow(s,auto){const r=el('div','row');const p1=el('button','primary','▶ 듣기');p1.onclick=()=>speak(s.zh,0.95);const p2=el('button','','🐢 느리게');p2.onclick=()=>speak(s.zh,slow());r.append(p1,p2);if(auto)setTimeout(()=>speak(s.zh,0.95),250);return r}
+function renderItem(){
+  const it=SES.items[SES.i],box=$('sesBox');box.textContent='';sesHead(box,it);const s=it.s;
+  const quietMode=SES.mode==='quiet';
+  if(it.t==='learn'){
+    box.append(el('h3','','새 문장'),badges(s),revealBlock(s),audioRow(s,!quietMode));
+    box.append(el('p','small',quietMode?'소리 내지 말고 입 모양으로 두 번 따라 해 보세요.':'두 번 따라 말해 보세요. 느리게 한 번, 보통 속도로 한 번.'));
+    SES.xp+=5;addXp(5);if(!S.srs[s.id])S.srs[s.id]={lv:0,due:today()};save();
+    nextBtn(box,'알겠어요');return;
+  }
+  if(it.t==='listen'||it.t==='read'){
+    box.append(el('h3','',it.t==='listen'?'듣고 뜻을 고르세요':'읽고 뜻을 고르세요'));
+    if(it.t==='listen')box.append(audioRow(s,true));else box.append(el('div','big-zh',s.zh));
+    const others=shuffle(SENT.filter(x=>x.id!==s.id&&x.ko!==s.ko&&x.cat===s.cat)).slice(0,3);
+    const opts=el('div','opts');
+    shuffle([s,...others]).forEach(o=>{const b=el('button','',o.ko);b.onclick=()=>{
+      if(SES.answered)return;const ok=o.id===s.id;b.classList.add(ok?'right':'wrong');
+      if(!ok)[...opts.children].forEach(x=>{if(x.textContent===s.ko)x.classList.add('right')});
+      answer(it,ok);box.append(revealBlock(s));nextBtn(box)};opts.append(b)});
+    box.append(opts);return;
+  }
+  if(it.t==='tiles'){
+    box.append(el('h3','','뜻에 맞게 글자 조각을 순서대로 누르세요'),el('div','ko',s.ko));
+    if(!quietMode){const r=el('div','row');const p=el('button','','▶ 힌트로 듣기');p.onclick=()=>speak(s.zh,0.9);r.append(p);box.append(r)}
+    const hz=[...s.zh.replace(/[^\p{Script=Han}]/gu,'')];let k=0;const words=s.w.map(w=>{const t=hz.slice(k,k+w.length).join('');k+=w.length;return t}).filter(Boolean);
+    let pieces=words.length>=3?words:hz;
+    const others=shuffle(SENT.filter(x=>x.id!==s.id)).slice(0,6).flatMap(x=>{const h=[...x.zh.replace(/[^\p{Script=Han}]/gu,'')];let j=0;return x.w.map(w=>{const t=h.slice(j,j+w.length).join('');j+=w.length;return t})});
+    const dis=shuffle(others.filter(t=>t&&!pieces.includes(t)&&t.length<=3)).slice(0,2);
+    const answerRow=el('div','tilebox ans');const bank=el('div','tilebox');
+    const pick=[];
+    function draw(){answerRow.textContent='';bank.textContent='';
+      if(!pick.length)answerRow.append(el('span','small','여기에 순서대로 놓여요'));
+      pick.forEach((p,i)=>{const b=el('button','tile-b zh',p.t);b.onclick=()=>{if(SES.answered)return;pick.splice(i,1);p.used=false;draw()};answerRow.append(b)});
+      pool.forEach(p=>{const b=el('button','tile-b zh',p.t);b.disabled=p.used;b.onclick=()=>{if(SES.answered||p.used)return;p.used=true;pick.push(p);draw()};bank.append(b)})}
+    const pool=shuffle([...pieces,...dis].map(t=>({t,used:false})));draw();
+    const chk=el('button','primary','확인');
+    chk.onclick=()=>{if(SES.answered||!pick.length)return;const got=pick.map(p=>p.t).join('');const ok=got===hz.join('');
+      answer(it,ok);const st=el('div','status '+(ok?'ok':'bad'),ok?'✓ 맞았어요':'✗ 정답과 달라요');box.append(st,revealBlock(s));if(!quietMode)speak(s.zh,0.9);nextBtn(box)};
+    box.append(answerRow,bank,chk);return;
+  }
+  if(it.t==='write'){
+    box.append(el('h3','',quietMode?'글자를 보고 병음을 성조 숫자로 쓰세요':'듣고 병음을 성조 숫자로 쓰세요'));
+    box.append(el('div','ko',s.ko));
+    if(quietMode)box.append(el('div','big-zh',s.zh));else box.append(audioRow(s,true));
+    const showZh=el('button','','글자 보기');if(!quietMode){showZh.onclick=()=>{showZh.replaceWith(el('div','big-zh',s.zh))};box.append(showZh)}
+    const inp=document.createElement('input');inp.type='text';inp.id='pyIn';inp.placeholder='예: ni3 hao3 (경성은 숫자 없이 또는 5)';inp.setAttribute('autocapitalize','off');inp.setAttribute('autocorrect','off');inp.setAttribute('spellcheck','false');inp.autocomplete='off';
+    box.append(inp,el('p','small','음절마다 띄어 쓰거나 숫자를 붙여 쓰세요. ü는 v로 써도 돼요. 3성이 이어질 때도 병음은 원래 성조(3)로 써요.'));
+    const chk=el('button','primary','채점');const skip=el('button','','모르겠어요');const r=el('div','row');r.append(chk,skip);box.append(r);
+    chk.onclick=()=>{if(SES.answered)return;const v=inp.value.trim();if(!v)return;const g=gradePinyin(s,v);answer(it,g.ok);box.append(renderPyGrade(s,g),revealBlock(s));if(!quietMode)speak(s.zh,0.85);nextBtn(box)};
+    skip.onclick=()=>{if(SES.answered)return;answer(it,false);box.append(revealBlock(s));nextBtn(box)};
+    return;
+  }
+  if(it.t==='speak'){
+    box.append(el('h3','','중국어로 말해 보세요'),el('div','ko',s.ko));
+    const hint=el('button','','힌트: 병음 보기');const hintBox=pyNode(s);hintBox.hidden=true;hint.onclick=()=>{hintBox.hidden=false;hint.remove()};
+    box.append(hint,hintBox);
+    const ta=document.createElement('textarea');ta.placeholder='여기를 누르고 키보드 🎤로 말하기';ta.id='speakIn';box.append(ta);
+    const st=el('div','status');st.hidden=true;
+    const r=el('div','row');const chk=el('button','primary','채점');const skip=el('button','','지금은 못 말해요');r.append(chk,skip);box.append(r,st);
+    chk.onclick=()=>{
+      if(SES.answered)return;const v=ta.value.trim();if(!v){st.hidden=false;st.className='status warn';st.textContent='입력칸이 비어 있어요.';return}
+      if(!/\p{Script=Han}/u.test(v)){st.hidden=false;st.className='status warn';st.textContent='한자가 없어요. 키보드를 중국어(간체)로 바꿔 주세요.';return}
+      const g=gradeSpeech(s,v);const ok=g.score>=85;st.hidden=false;st.className='status '+(ok?'ok':'bad');renderGrade(st,s,g);
+      answer(it,ok);box.append(revealBlock(s),audioRow(s,false));nextBtn(box)};
+    skip.onclick=()=>{if(SES.answered)return;SES.answered=true;box.append(revealBlock(s),audioRow(s,true));nextBtn(box)};
+    return;
+  }
+  if(it.t==='toneword'){
+    const w=it.w;box.append(el('h3','','듣고 성조 조합을 고르세요'));
+    const r=el('div','row');const p1=el('button','primary','▶ 듣기');p1.onclick=()=>speak(w.zh,0.8);const p2=el('button','','🐢 느리게');p2.onclick=()=>speak(w.zh,0.5);r.append(p1,p2);box.append(r);
+    const opts=el('div','opts tone-opts');const key=w.t.join('');
+    toneOptions(w).forEach(o=>{const b=el('button','',comboLabel(o));b.onclick=()=>{if(SES.answered)return;const ok=o.join('')===key;b.classList.add(ok?'right':'wrong');
+      if(!ok)[...opts.children].forEach(x=>{if(x.textContent===comboLabel(w.t))x.classList.add('right')});
+      answer(it,ok);box.append(el('div','status '+(ok?'ok':'bad'),(ok?'✓ ':'✗ ')+w.zh+'  '+w.py+'  ('+comboLabel(w.t)+')'));nextBtn(box)};opts.append(b)});
+    box.append(opts);setTimeout(()=>speak(w.zh,0.8),250);return;
+  }
+}
+
+// ================= pinyin writing grade =================
+function parsePy(inp){
+  const src=inp.toLowerCase().replace(/u:/g,'v').normalize('NFD').replace(/u\u0308/g,'v');
+  const out=[];const re=/([a-z\u0300-\u036f]+)([0-5]?)/g;let m;
+  while((m=re.exec(src))){let syl=m[1];let t=m[2]===''?null:+m[2];
+    const mk=syl.match(/[\u0304\u0301\u030c\u0300]/);if(mk&&t==null)t={'\u0304':1,'\u0301':2,'\u030c':3,'\u0300':4}[mk[0]];
+    syl=syl.replace(/[\u0300-\u036f]/g,'');if(t===5)t=0;if(syl)out.push([syl,t])}
+  return out;
+}
+const plain=x=>x.replace(/[üǖǘǚǜ]/g,'v').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function gradePinyin(s,inp){
+  const tgt=s.w.flat();const hz=[...s.zh.replace(/[^\p{Script=Han}]/gu,'')];
+  const got=parsePy(inp);
+  const ts=tgt.map(x=>plain(x[0])),gs=got.map(x=>x[0]);
+  let map=new Array(tgt.length).fill(-1);
+  if(ts.length===gs.length)map=map.map((_,i)=>i);
+  else{const m=ts.length,n=gs.length,d=Array.from({length:m+1},()=>new Array(n+1).fill(0));
+    for(let i=1;i<=m;i++)for(let j=1;j<=n;j++)d[i][j]=ts[i-1]===gs[j-1]?d[i-1][j-1]+1:Math.max(d[i-1][j],d[i][j-1]);
+    let i=m,j=n;while(i>0&&j>0){if(ts[i-1]===gs[j-1]){map[i-1]=j-1;i--;j--}else if(d[i-1][j]>=d[i][j-1])i--;else j--}}
+  const res=tgt.map(([syl,t],i)=>{
+    const j=map[i];if(j<0||gs[j]!==ts[i])return {syl,t,st:'miss',got:j>=0?got[j]:null,hz:hz[i]};
+    let dict=null;try{if(PP&&PP.pinyin){const n=PP.pinyin(hz[i],{toneType:'num'});dict=+(n.slice(-1))||0}}catch(e){}
+    const u=got[j][1];
+    const okT=t===0?(u==null||u===0||u===dict):(u===t||(dict!=null&&u===dict&&/[一不]/.test(hz[i])));
+    return {syl,t,st:okT?'ok':'tone',got:got[j],hz:hz[i],prevNext:tgt[i+1]&&tgt[i+1][1]};
+  });
+  return {res,ok:res.every(r=>r.st==='ok'),extra:Math.max(0,gs.length-ts.length)};
+}
+function renderPyGrade(s,g){
+  const box=el('div','status '+(g.ok?'ok':'bad'));
+  box.append(el('div','',g.ok?'✓ 성조까지 모두 맞았어요':'✗ 고칠 곳이 있어요 (초록 맞음 · 노랑 성조만 틀림 · 빨강 소리 틀림)'));
+  const d=el('div','diff');g.res.forEach(r=>d.append(el('span',r.st==='ok'?'m':r.st==='tone'?'tn':'x',r.syl)));box.append(d);
+  const notes=[];
+  g.res.forEach(r=>{
+    if(r.st==='tone'){const u=r.got[1];let n=r.hz+' '+r.syl+': 정답 '+(r.t?r.t+'성':'경성')+', 쓴 것 '+(u==null?'숫자 없음':u===0?'경성':u+'성');
+      if(r.t===3&&u===2&&r.prevNext===3)n+=' → 발음은 2성처럼 하지만 병음은 원래 3성으로 써요';
+      if(/[一不]/.test(r.hz))n+=' → '+r.hz+' 성조 변화 주의';notes.push(n)}
+    else if(r.st==='miss')notes.push(r.hz+' '+r.syl+': '+(r.got?'"'+r.got[0]+'"로 씀':'빠짐'));
+  });
+  if(g.extra)notes.push('음절이 '+g.extra+'개 더 있어요');
+  if(notes.length)box.append(el('div','',notes.join('\n')));
+  return box;
+}
+
+// ================= hands-free =================
+function startHands(){
+  let pool=dueList().slice(0,8);if(pool.length<8)pool=pool.concat(weakest(8-pool.length,pool));
+  if(pool.length<3)pool=pool.concat(nextNew(3-pool.length));
+  if(!hasSS){alertBox('이 브라우저는 음성 읽기가 안 돼서 자동 재생을 할 수 없어요.');return}
+  HF={pool,i:0,tok:Date.now()};show('session');handsStep();
+}
+function handsStop(){if(!HF)return;HF=null;if(hasSS)speechSynthesis.cancel()}
+function handsStep(){
+  if(!HF)return;const tok=HF.tok;const box=$('sesBox');box.textContent='';
+  if(HF.i>=HF.pool.length){box.append(el('h2','','끝! 들으며 따라 하기 '+HF.pool.length+'문장'));addXp(HF.pool.length*3);save();
+    const r=el('div','row');const h=el('button','primary','홈으로');h.onclick=()=>{location.hash='';show('home')};const a=el('button','','한 번 더');a.onclick=startHands;r.append(h,a);box.append(r);HF=null;return}
+  const s=HF.pool[HF.i];
+  box.append(el('span','small','🚶 들으며 따라 하기 · '+(HF.i+1)+' / '+HF.pool.length));
+  const stage=el('div','status','① 느리게 들어요');box.append(el('div','ko',s.ko),el('div','big-zh',s.zh),pyNode(s),stage);
+  const r=el('div','row');const st=el('button','primary','■ 멈춤');st.onclick=()=>{handsStop();location.hash='';show('home')};const sk=el('button','','다음 문장');sk.onclick=()=>{if(!HF)return;HF.i++;HF.tok=Date.now();speechSynthesis.cancel();handsStep()};r.append(st,sk);box.append(r);
+  const alive=()=>HF&&HF.tok===tok;
+  speak(s.zh,slow(),()=>{if(!alive())return;stage.textContent='② 따라 말해 보세요';
+    setTimeout(()=>{if(!alive())return;stage.textContent='③ 보통 속도로 한 번 더';
+      speak(s.zh,0.95,()=>{if(!alive())return;stage.textContent='④ 한 번 더 따라 말해 보세요';
+        setTimeout(()=>{if(!alive())return;HF.i++;HF.tok=Date.now();handsStep()},Math.max(2500,s.w.flat().length*550))})},Math.max(2500,s.w.flat().length*600))});
+}
+
+// ================= scripted roleplay =================
+const SCENES={
+ '시술 상담':[
+  {p:['医生好！我想做热玛吉。','Yīshēng hǎo! Wǒ xiǎng zuò Rèmǎjí.','선생님 안녕하세요! 써마지 받고 싶어요.'],d:['您最在意哪里？','Nín zuì zàiyì nǎlǐ?','가장 신경 쓰이는 곳이 어디예요?'],keys:/哪里|哪儿|在意|担心/,hint:'가장 신경 쓰이는 곳을 물어보세요'},
+  {p:['我觉得脸有点下垂。','Wǒ juéde liǎn yǒudiǎn xiàchuí.','얼굴이 좀 처진 것 같아요.'],d:['以前做过什么项目吗？','Yǐqián zuòguo shénme xiàngmù ma?','전에 받아 본 시술 있으세요?'],keys:/以前|做过/,hint:'전에 받은 시술이 있는지 물어보세요'},
+  {p:['没有，这是第一次。','Méiyǒu, zhè shì dì yī cì.','아니요, 처음이에요.'],d:['我先给您说明一下。','Wǒ xiān gěi nín shuōmíng yíxià.','먼저 설명해 드릴게요.'],keys:/说明|介绍/,hint:'먼저 설명하겠다고 하세요'},
+  {p:['疼不疼？','Téng bu téng?','아파요?'],d:['会有一点疼，先敷麻药。','Huì yǒu yìdiǎn téng, xiān fū máyào.','조금 아플 수 있어요. 먼저 마취크림 발라요.'],keys:/疼|麻药/,hint:'조금 아플 수 있고 마취크림을 먼저 바른다고 하세요'}],
+ '시술 중':[
+  {p:['有点疼……','Yǒudiǎn téng……','좀 아파요…'],d:['还好吗？别紧张。','Hái hǎo ma? Bié jǐnzhāng.','괜찮으세요? 긴장하지 마세요.'],keys:/还好|紧张|放松|没事/,hint:'괜찮은지 묻고 긴장하지 말라고 하세요'},
+  {p:['还要多久？','Hái yào duō jiǔ?','얼마나 더 걸려요?'],d:['马上就好。','Mǎshàng jiù hǎo.','곧 끝나요.'],keys:/马上|快/,hint:'곧 끝난다고 하세요'},
+  {p:['好的。','Hǎo de.','네.'],d:['好了，请照一下镜子。','Hǎo le, qǐng zhào yíxià jìngzi.','다 됐어요. 거울 한번 보세요.'],keys:/镜子|好了|结束/,hint:'끝났으니 거울을 보라고 하세요'}],
+ '자기소개':[
+  {p:['你好！你是这里的医生吗？','Nǐ hǎo! Nǐ shì zhèlǐ de yīshēng ma?','안녕하세요! 여기 의사 선생님이세요?'],d:['是的，我是皮肤科医生。','Shì de, wǒ shì pífūkē yīshēng.','네, 저는 피부과 의사예요.'],keys:/医生/,hint:'피부과 의사라고 하세요'},
+  {p:['你是哪国人？','Nǐ shì nǎ guó rén?','어느 나라 사람이에요?'],d:['我是韩国人。','Wǒ shì Hánguó rén.','저는 한국 사람이에요.'],keys:/韩国/,hint:'한국 사람이라고 하세요'},
+  {p:['你的中文说得不错！','Nǐ de Zhōngwén shuō de búcuò!','중국어 잘하시네요!'],d:['谢谢，我在学中文。','Xièxie, wǒ zài xué Zhōngwén.','고마워요, 중국어 공부하고 있어요.'],keys:/学|谢/,hint:'고맙다, 중국어 공부 중이라고 하세요'},
+  {p:['济州天气怎么样？','Jìzhōu tiānqì zěnmeyàng?','제주 날씨 어때요?'],d:['今天风很大。','Jīntiān fēng hěn dà.','오늘은 바람이 세요.'],keys:/风|天气|冷|好/,hint:'오늘 날씨를 말해 보세요'}]
+};
+let rpScene='시술 상담',rpStep=-1,rpOk=0;
+const seg=$('rpSceneSeg');Object.keys(SCENES).forEach(k=>{const b=el('button','',k);b.onclick=()=>{rpScene=k;[...seg.children].forEach(x=>x.setAttribute('aria-pressed',String(x===b)));resetRp()};seg.append(b)});
+seg.firstChild.setAttribute('aria-pressed','true');
+function bubble(c,who,zh,meta,hideable){const b=el('div','bubble '+who);b.append(el('div','zh'+(hideable?' hideable':''),zh));if(meta)b.append(el('div','meta'+(hideable?' hideable':''),meta));c.append(b);b.scrollIntoView({block:'nearest',behavior:'smooth'});return b}
+function resetRp(){rpStep=-1;$('rpChat').textContent='';$('rpInputArea').hidden=true;$('rpStatus').hidden=true;$('rpStart').hidden=false;$('rpStart').textContent='시작'}
+$('rpHide').onchange=()=>{$('rpChat').classList.toggle('hide-text',$('rpHide').checked);$('aiChat').classList.toggle('hide-text',$('rpHide').checked)};
+function rpTurn(){const t=SCENES[rpScene][rpStep];bubble($('rpChat'),'p',t.p[0],t.p[1]+' · '+t.p[2],true);speak(t.p[0],0.95);$('rpHint').textContent='할 말: '+t.hint;$('rpInput').value='';$('rpInputArea').hidden=false}
+$('rpStart').onclick=()=>{$('rpChat').textContent='';rpStep=0;rpOk=0;$('rpStart').hidden=true;$('rpStatus').hidden=true;rpTurn()};
+$('rpReplay').onclick=()=>{if(rpStep>=0)speak(SCENES[rpScene][rpStep].p[0],slow())};
+$('rpShow').onclick=()=>{if(rpStep<0)return;const t=SCENES[rpScene][rpStep];const st=$('rpStatus');st.hidden=false;st.className='status';st.textContent='모범 답: '+t.d[0]+'\n'+t.d[1]+'\n'+t.d[2];speak(t.d[0],0.85)};
+$('rpSend').onclick=()=>{
+  if(rpStep<0)return;const v=$('rpInput').value.trim();if(!v)return;const t=SCENES[rpScene][rpStep];
+  bubble($('rpChat'),'d',v,'',false);
+  const g=gradeSpeech({zh:t.d[0],toneless:sylOf(t.d[0]),w:[sylOf(t.d[0]).map(x=>[x,0])]},v);
+  const ok=t.keys.test(v)||g.score>=70;if(ok)rpOk++;
+  const st=$('rpStatus');st.hidden=false;st.className='status '+(ok?'ok':'warn');
+  st.textContent=(ok?'✓ 통했어요':'△ 뜻이 잘 안 전해질 수 있어요')+'\n모범 답: '+t.d[0]+'  '+t.d[1];
+  rpStep++;
+  if(rpStep<SCENES[rpScene].length)setTimeout(rpTurn,800);
+  else{$('rpInputArea').hidden=true;const all=SCENES[rpScene].length;const pass=rpOk===all;
+    st.textContent+='\n\n끝! '+all+'번 중 '+rpOk+'번 통했어요.'+(pass?' 통과!':'');
+    S.rp.push({date:today(),scene:rpScene+'(정해진 대화)',result:pass?'pass':'stuck',score:rpOk+'/'+all});S.rp=S.rp.slice(-40);save();
+    rpStep=-1;$('rpStart').hidden=false;$('rpStart').textContent='다시 하기'}
+};
+
+// ================= Claude roleplay =================
+let sample=null,aiTurns=[],aiBusy=false,aiN=0,aiLevel='easy';
+if(window.claude&&claude.use)claude.use('sample').then(s=>{sample=s}).catch(()=>{});
+document.querySelectorAll('#aiSpeed button').forEach(b=>b.onclick=()=>{aiLevel=b.dataset.s;document.querySelectorAll('#aiSpeed button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))});
+const ROLE={'시술 상담':'제주도 피부미용의원 진료실에서 한국인 의사를 만난 중국 본토 관광객 환자. 장면: 원하는 시술(써마지 热玛吉, 울쎄라 超声刀, 레이저 토닝, 보톡스, 필러, 스킨부스터 중 하나)과 피부·외모 고민(기미, 모공, 주름, 처짐 등)을 이야기한다. 접수·결제 이야기는 하지 않는다.',
+ '시술 설명':'제주도 피부미용의원에서 시술 설명을 듣는 중국 본토 관광객 환자. 시간, 통증, 마취크림, 끝나고 얼굴이 어떤지 같은 짧은 질문을 한다. 어려운 의학 질문은 하지 않는다.',
+ '시술 중':'제주도 피부미용의원에서 시술을 받는 중인 중국 본토 관광객 환자. 아프다, 뜨겁다, 얼마나 남았냐 같은 짧은 반응만 한다.',
+ '기분·안부':'시술을 받으러 온 중국 본토 관광객 환자. 의사가 컨디션과 기분을 물으면 여행, 피곤함, 긴장 같은 이야기를 짧게 한다.',
+ '자기소개':'제주도 피부과에서 한국인 의사를 만난 중국 본토 관광객. 장면: 서로 자기소개, 어디서 왔는지, 중국어 공부 이야기.',
+ '날씨·제주':'제주도를 여행 중인 중국 본토 관광객. 장면: 날씨와 제주 여행 이야기(바다, 바람, 맛집, 처음 왔는지).'};
+function aiRules(){return '너는 '+ROLE[$('aiScene').value]+'\n상대는 중국어를 배우는 한국인 의사다. '+(aiLevel==='easy'?'짧고 쉬운 보통화로 한 번에 한두 문장만 말한다.':'실제 관광객처럼 자연스러운 보통화로, 구어 표현도 섞어 한두 문장으로 말한다.')+' 실제 개인정보(전체 이름, 연락처)는 만들지 말고 성만 말한다. 의사의 말이 틀려도 대화 중에는 고치지 말고 환자/관광객으로서 자연스럽게 반응한다. 답은 JSON 하나로만: {"zh":"간체 중국어 대사","pinyin":"성조 표시 병음","ko":"한국어 뜻"}'}
+function aiErr(e){const c=e&&e.code;return ({not_granted:'허용하지 않아서 쓸 수 없어요.',rate_limited:'사용량 한도예요. 잠시 뒤 다시 해 주세요.',sampling_disabled:'이 화면에서 Claude 연결이 꺼져 있어요.',capability_disabled:'이 화면에서 Claude 연결이 꺼져 있어요.',invalid_json:'답 형식이 깨졌어요. 다시 보내 주세요.'}[c]||'연결 오류')+' ('+(c||'?')+')'}
+function aiSt(t,cls){const s=$('aiStatus');s.hidden=false;s.className='status'+(cls?' '+cls:'');s.textContent=t}
+async function aiAsk(){
+  aiBusy=true;['aiStart','aiSend','aiFeedback'].forEach(id=>$(id).disabled=true);aiSt('상대가 말하는 중…');
+  try{const r=await sample.json(aiTurns,{modelTier:'quick',cache:false});
+    if(!r||typeof r.zh!=='string')throw {code:'invalid_json'};
+    aiTurns.push({role:'assistant',content:JSON.stringify(r)});
+    bubble($('aiChat'),'p',r.zh,String(r.pinyin||'')+' · '+String(r.ko||''),true);speak(r.zh,0.95);aiN++;
+    $('aiStatus').hidden=true;$('aiInput').hidden=false;$('aiSend').hidden=false;$('aiFeedback').hidden=aiN<2;$('aiInput').value='';
+  }catch(e){aiSt('✗ '+aiErr(e),'bad')}
+  finally{aiBusy=false;['aiStart','aiSend','aiFeedback'].forEach(id=>$(id).disabled=false)}
+}
+$('aiStart').onclick=()=>{
+  if(!sample){aiSt(window.claude?'이 화면에서는 Claude 롤플레이를 쓸 수 없어요. 프로젝트 채팅의 "롤플레이: 장면 이름"을 써 주세요.':'Claude 롤플레이는 Claude에 로그인된 화면에서 돼요. 아래 버튼을 누르면 Safari에서 롤플레이 화면이 열려요. 또는 Claude 채팅에 "롤플레이: 장면 이름"이라고 보내도 돼요.','warn');const a=$('aiOpenArtifact');if(!window.claude){if(isIOS)a.href='x-safari-'+a.href;a.hidden=false}return}
+  if(aiBusy)return;$('aiChat').textContent='';aiN=0;$('aiSelf').hidden=true;
+  aiTurns=[{role:'user',content:aiRules()+'\n\n(의사가 막 인사를 했다. 첫 마디를 해라.)'}];$('aiStart').textContent='새로 시작';aiAsk();
+};
+$('aiSend').onclick=()=>{if(aiBusy)return;const v=$('aiInput').value.trim();if(!v)return;bubble($('aiChat'),'d',v,'',false);
+  aiTurns.push({role:'user',content:'의사: '+v+'\n(다음 대사를 같은 JSON 형식으로.)'});aiAsk()};
+$('aiFeedback').onclick=async()=>{
+  if(aiBusy||!sample)return;aiBusy=true;$('aiFeedback').disabled=true;
+  const log=aiTurns.slice(1).map(t=>t.role==='user'?t.content.split('\n')[0]:'상대: '+(()=>{try{return JSON.parse(t.content).zh}catch(e){return ''}})()).join('\n');
+  aiSt('고칠 점 정리 중… (10~40초)');
+  try{const {text}=await sample('아래는 중국어 입문자인 한국인 피부과 의사와 중국인 상대의 롤플레이다. 의사의 중국어만 평가해서 한국어로 짧게 답해라. 표나 마크다운 기호 없이 줄바꿈만 써라.\n형식:\n1) 틀린 표현 → 고친 문장(간체 / 성조 표시 병음)\n2) 성조가 헷갈리기 쉬운 곳(3성 변화, 不·一 변화 포함)\n3) 더 자연스러운 표현 1~2개\n4) 상대가 한 말 중 알아두면 좋은 표현 1~2개\n확실하지 않은 표현은 "원어민 확인 필요"라고 적어라. 의사가 잘했으면 짧게 칭찬해라.\n\n'+log,{cache:false});
+    aiSt(text,'ok');$('aiSelf').hidden=false;
+    S.rp.push({date:today(),scene:$('aiScene').value+'(Claude)',result:'',fb:text.slice(0,600)});S.rp=S.rp.slice(-40);save();
+  }catch(e){aiSt('✗ '+aiErr(e),'bad')}
+  finally{aiBusy=false;$('aiFeedback').disabled=false}
+};
+document.querySelectorAll('[data-self]').forEach(b=>b.onclick=()=>{const last=S.rp[S.rp.length-1];if(last&&!last.result){last.result=b.dataset.self;save()}$('aiSelf').hidden=true;renderHome()});
+
+// ================= init =================
+function renderAll(){renderHome();renderSceneSel();renderCard();renderSlowSeg()}
+renderAll();
+show(location.hash.slice(1)||'home');
+})();
+</script>
+
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}</script>
+</body></html>
