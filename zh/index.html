@@ -183,7 +183,7 @@ details summary{cursor:pointer;color:var(--accent);font-size:.92rem}
       <div class="row"><span class="small">느리게 속도</span><div class="seg" id="slowSeg"><button data-r="0.5">0.5</button><button data-r="0.6">0.6</button><button data-r="0.7">0.7</button></div></div>
       <label class="small" for="voiceSel">중국어 음성</label>
       <select id="voiceSel"><option>불러오는 중…</option></select>
-      <p class="small">아이폰은 무음 모드를 끄면 소리가 나요. 기록은 아이폰·PC가 같이 써요.</p>
+      <p class="small" id="saveNote">아이폰은 무음 모드를 끄면 소리가 나요. 기록은 아이폰·PC가 같이 써요.</p>
       <div class="row"><button id="copyWeekly">주간 점검용 기록 복사</button></div>
       <textarea id="weeklyBox" readonly hidden style="font-family:var(--font);font-size:.85rem;min-height:140px"></textarea>
     </section>
@@ -926,6 +926,7 @@ document.querySelectorAll('[data-self]').forEach(b=>b.onclick=()=>{const last=S.
 
 // ================= init =================
 function renderAll(){renderHome();renderSceneSel();renderCard();renderSlowSeg()}
+if(!window.claude)$('saveNote').textContent='아이폰은 무음 모드를 끄면 소리가 나요. 기록은 이 기기에만 저장돼요.';
 renderAll();
 show(location.hash.slice(1)||'home');
 })();
